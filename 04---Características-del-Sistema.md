@@ -29,10 +29,10 @@
 
 | Código | Título |
 |--------|--------|
-| [HU_010](HU_010) | Registrar una sala nueva |
-| [HU_011](HU_011) | Editar información de salas |
-| [HU_012](HU_012) | Eliminar salas |
-| [HU_013](HU_013) | Establecer horarios restringidos |
+| [HU_010](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/10) | Registrar una sala nueva |
+| [HU_011](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/11) | Editar información de salas |
+| [HU_012](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/12) | Eliminar salas |
+| [HU_013](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/13) | Establecer horarios restringidos |
 
 ---
 
@@ -40,8 +40,8 @@
 
 | Código | Título |
 |--------|--------|
-| [HU_014](HU_014) | Generar reporte de ocupación |
-| [HU_015](HU_015) | Reporte de cancelaciones e inasistencias |
+| [HU_014](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/14) | Generar reporte de ocupación |
+| [HU_015](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/15) | Reporte de cancelaciones e inasistencias |
 
 ---
 

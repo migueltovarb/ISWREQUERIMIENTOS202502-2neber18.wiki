@@ -6,6 +6,7 @@ Interfaz web con:
 - Calendario de reservas
 - Reservas activas
 - Confirmación / cancelación
+<img width="1524" height="2564" alt="image" src="https://github.com/user-attachments/assets/bc95df5e-f252-4051-9e9d-6e68285b7e51" />
 
 ## 3.2 Interfaces de Hardware
 - Computadoras y portátiles con internet

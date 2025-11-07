@@ -1,15 +1,22 @@
 # 3. Requisitos de interfaz externa
 
 ## 3.1 Interfaces de Usuario
-Interfaz web con:
-- Lista de salas
-<img width="500px" height="500px" alt="image" src="https://github.com/user-attachments/assets/bc95df5e-f252-4051-9e9d-6e68285b7e51" />
-- Calendario de reservas
-<img width="500px" height="500px" alt="image" src="https://github.com/user-attachments/assets/6e097be0-9b9e-4528-8ef6-20ecbd5be370" />
 
-- Reservas activas
-- Confirmación / cancelación
+El sistema contará con una interfaz web accesible desde cualquier navegador moderno (Chrome, Firefox, Edge, Safari).
+La pantalla principal mostrará las funciones disponibles según el tipo de usuario:
 
+Crear nueva reserva
+
+Ver reservas activas
+
+Confirmar asistencia
+
+Cancelar reserva
+
+Administración de salas (sólo usuarios con rol administrador)
+
+El diseño de la interfaz será responsivo, permitiendo su uso en computadores, tablets y dispositivos móviles.
+Cada pantalla mostrará campos claros y botones visibles para evitar errores de uso.
 
 ## 3.2 Interfaces de Hardware
 - Computadoras y portátiles con internet

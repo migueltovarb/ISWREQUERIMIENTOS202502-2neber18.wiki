@@ -1,3 +1,4 @@
+
 # 2. Descripción del sistema
 
 ## 2.1 Perspectiva del producto

@@ -7,7 +7,7 @@
 | Código | Título |
 |--------|--------|
 | [HU_001](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/1) | Crear reserva de sala |
-| [HU_002](HU_002) | Seleccionar fecha y hora de reserva |
+| [HU_002](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/2) | Seleccionar fecha y hora de reserva |
 | [HU_003](HU_003) | Cancelar reserva |
 | [HU_004](HU_004) | Confirmar asistencia |
 | [HU_005](HU_005) | Ver historial de reservas |

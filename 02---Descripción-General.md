@@ -37,3 +37,29 @@ El sistema permitirá seleccionar una sala, elegir fecha y hora, confirmar asist
 - Windows / Mac / Linux
 - Android / iOS
 
+2.5 Restricciones de diseño
+
+Utilizar Python
+
+Utilizar Django
+
+Utilizar SQL como base de datos
+
+ 2.6 Documentación para el Usuario
+
+Manual de usuario básico.
+
+Guía rápida de referencia.
+
+Tutoriales de uso inicial en video.
+
+ 2.7 Supuestos y dependencias
+
+Se supone que los usuarios tienen acceso a dispositivos compatibles con la página.
+
+Se supone que las actualizaciones seguirán siendo compatibles con navegador y sistema operativo.
+
+Se supone que el sistema de inicio de sesión institucional podrá integrarse correctamente.
+
+Se supone que los usuarios tienen conexión a una red de internet.
+

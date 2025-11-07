@@ -1,16 +1,80 @@
-<html>
-<body>
-<!--StartFragment--><h2 data-start="328" data-end="359"><strong data-start="331" data-end="359">4.1 Historias de Usuario</strong></h2>
-<h3 data-start="361" data-end="405"><strong data-start="365" data-end="405">4.1.1 Creación y Gestión de Reservas</strong></h3>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Código | Título
--- | --
-HU_001 | Crear reserva de sala
-HU_002 | Seleccionar fecha y hora
-HU_003 | Cancelar reserva
-HU_004 | Confirmar asistencia
-HU_005 | Ver historial de reservas
+# 4. Características del Sistema
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+## 4.1 Historias de Usuario
+
+### 4.1.1 Creación y Gestión de Reservas
+
+| Código | Título |
+|--------|--------|
+| [HU_001](HU_001) | Crear reserva de sala |
+| [HU_002](HU_002) | Seleccionar fecha y hora de reserva |
+| [HU_003](HU_003) | Cancelar reserva |
+| [HU_004](HU_004) | Confirmar asistencia |
+| [HU_005](HU_005) | Ver historial de reservas |
+
+---
+
+### 4.1.2 Notificaciones
+
+| Código | Título |
+|--------|--------|
+| [HU_006](HU_006) | Notificación de reserva creada |
+| [HU_007](HU_007) | Recordatorio antes del inicio |
+| [HU_008](HU_008) | Notificación de cancelación |
+| [HU_009](HU_009) | Registro automático de inasistencias |
+
+---
+
+### 4.1.3 Administración de Salas
+
+| Código | Título |
+|--------|--------|
+| [HU_010](HU_010) | Registrar una sala nueva |
+| [HU_011](HU_011) | Editar información de salas |
+| [HU_012](HU_012) | Eliminar salas |
+| [HU_013](HU_013) | Establecer horarios restringidos |
+
+---
+
+### 4.1.4 Reportes
+
+| Código | Título |
+|--------|--------|
+| [HU_014](HU_014) | Generar reporte de ocupación |
+| [HU_015](HU_015) | Reporte de cancelaciones e inasistencias |
+
+---
+
+## 4.2 Requisitos Funcionales
+
+| Código | Descripción |
+|--------|-------------|
+| RF01 | El sistema debe permitir crear reservas seleccionando sala, fecha y hora. |
+| RF02 | El usuario podrá visualizar disponibilidad de salas en tiempo real. |
+| RF03 | El sistema permitirá cancelar reservas hasta 2 horas antes sin sanción. |
+| RF04 | El usuario deberá confirmar asistencia desde la plataforma. |
+| RF05 | El sistema registrará inasistencias automáticamente. |
+| RF06 | El administrador podrá agregar, modificar o eliminar salas. |
+| RF07 | El sistema permitirá establecer restricciones de horario/uso. |
+| RF08 | El sistema generará reportes de ocupación e historial. |
+| RF09 | El sistema limitará a cada usuario a máximo 3 reservas activas. |
+| RF10 | El acceso será mediante autenticación con correo institucional. |
+| RF11 | El sistema almacenará la información en base de datos SQL. |
+| RF12 | El sistema debe registrar fecha, hora y usuario de cada reserva. |
+
+---
+
+## 4.3 Requisitos No Funcionales
+
+| Código | Descripción |
+|--------|-------------|
+| RNF01 | El sistema deberá soportar mínimo 200 usuarios concurrentes. |
+| RNF02 | El tiempo de respuesta no debe superar 3 segundos por consulta. |
+| RNF03 | La plataforma debe estar disponible 24/7 con 99% de uptime. |
+| RNF04 | La interfaz debe ser accesible desde móvil y escritorio. |
+| RNF05 | La comunicación debe ser segura mediante HTTPS. |
+| RNF06 | El sistema debe cumplir con normas de protección de datos personales. |
+| RNF07 | La base de datos deberá realizar copias de seguridad diarias. |
+| RNF08 | En caso de caída, el sistema debe recuperar datos automáticamente. |
+| RNF09 | El sistema integrará servicios institucionales mediante API o SSO. |
+| RNF10 | La experiencia de usuario debe ser intuitiva y amigable. |

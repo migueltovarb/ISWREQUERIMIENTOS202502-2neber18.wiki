@@ -16,6 +16,8 @@ El sistema permitirá seleccionar una sala, elegir fecha y hora, confirmar asist
 - Notificaciones por correo y web
 - Reportes de ocupación
 - Gestión de salas (administración)
+<img width="1024" height="1024" alt="ChatGPT Image 6 nov 2025, 10_17_50 p m" src="https://github.com/user-attachments/assets/ee01476f-a7f0-4fc0-ae2d-481b9a8c86e4" />
+
 
 ---
 

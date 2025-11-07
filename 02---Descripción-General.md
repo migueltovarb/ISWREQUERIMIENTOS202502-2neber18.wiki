@@ -5,7 +5,7 @@ El Sistema de Reservas de Salas Académicas es una plataforma web que facilita l
 El sistema se integra con el correo institucional y, opcionalmente, con el SSO o API de usuarios para verificar identidad y pertenencia.
 
 El producto funcionará como soporte a la gestión académica institucional, permitiendo automatizar procesos que antes se realizaban manualmente.
-<img width="500px" height="500px" alt="image" src="https://github.com/user-attachments/assets/5510f5c0-869b-46fb-b948-8962b44a89d3" />
+<img width="500px" height="500px" alt="image" src="https://github.com/user-attachments/assets/9e5167ae-c796-4614-bcc7-d2af87b01d0d" />
 
 ## 2.2 Funciones del producto
 El sistema permitirá:
@@ -17,7 +17,7 @@ El sistema permitirá:
 - Gestionar salas, horarios y disponibilidad
 - Generar reportes e indicadores de uso
 - Permitir reservas grupales
-<img width="500px" height="500px" alt="image" src="https://github.com/user-attachments/assets/9e5167ae-c796-4614-bcc7-d2af87b01d0d" />
+<img width="500px" height="500px" alt="image" src="https://github.com/user-attachments/assets/5510f5c0-869b-46fb-b948-8962b44a89d3" />
 
 
 ## 2.3 Clases y características de los usuarios

@@ -1,64 +1,52 @@
-# 2. Descripción del sistema
+# 2. Descripción General
 
 ## 2.1 Perspectiva del producto
-El sistema permitirá seleccionar una sala, elegir fecha y hora, confirmar asistencia, cancelar reservas y generar reportes de uso. El objetivo es organizar el acceso a los espacios y evitar conflictos de horario.
+El Sistema de Reservas de Salas Académicas es una plataforma web que facilita la asignación y uso de salas dentro de la institución.  
+El sistema se integra con el correo institucional y, opcionalmente, con el SSO o API de usuarios para verificar identidad y pertenencia.
 
-### Diagrama de contexto
-<img width="921" height="614" alt="image" src="https://github.com/user-attachments/assets/9e5167ae-c796-4614-bcc7-d2af87b01d0d" />
-
-
----
+El producto funcionará como soporte a la gestión académica institucional, permitiendo automatizar procesos que antes se realizaban manualmente.
 
 ## 2.2 Funciones del producto
-- Registro de reservas
-- Cancelación de reservas
-- Confirmación de asistencia
-- Notificaciones por correo y web
-- Reportes de ocupación
-- Gestión de salas (administración)
-<img width="658" height="653" alt="image" src="https://github.com/user-attachments/assets/5510f5c0-869b-46fb-b948-8962b44a89d3" />
+El sistema permitirá:
 
+- Registrar usuarios mediante correo institucional
+- Crear, confirmar y cancelar reservas
+- Enviar notificaciones y recordatorios automáticos
+- Registrar inasistencias y aplicar sanciones
+- Gestionar salas, horarios y disponibilidad
+- Generar reportes e indicadores de uso
+- Permitir reservas grupales
 
+## 2.3 Clases y características de los usuarios
+| Tipo de usuario | Características y permisos |
+|-----------------|---------------------------|
+| **Estudiante** | Puede reservar salas, confirmar o cancelar, recibir notificaciones |
+| **Docente** | Puede reservar, supervisar grupos y validar asistencia |
+| **Administrador** | Gestiona salas, reportes, sanciones y configuración del sistema |
 
+## 2.4 Entorno de operación
+- Plataforma web accesible mediante navegador (Chrome, Firefox, Edge, Safari)
+- Compatible con equipos de escritorio, portátiles, celulares y tabletas
+- Base de datos SQL
+- Integración con SSO o correo institucional
+- Requiere conexión a internet
 
----
+## 2.5 Restricciones de diseño e implementación
+- El sistema utilizará Python con Django
+- Base de datos SQL obligatoria
+- Uso exclusivo de correo institucional para autenticación
+- El sistema debe respetar políticas de privacidad y protección de datos
 
-## 2.3 Clases de usuarios
-| Usuario | Acciones |
-|---------|----------|
-| Estudiantes | Reservar, cancelar, confirmar asistencia |
-| Docentes | Reservar y validar reservas de grupos |
-| Administradores | Gestionar salas, reportes, sanciones |
+## 2.6 Documentación del usuario
+El sistema contará con:
 
----
+- Manual de usuario en PDF
+- Guía rápida dentro de la plataforma
+- Preguntas frecuentes (FAQ)
+- Tutoriales de uso inicial en video
 
-## 2.4 Entorno Operativo
-- Navegadores web modernos (Chrome, Edge, Firefox, Safari)
-- Windows / Mac / Linux
-- Android / iOS
-
-## 2.5 Restricciones de diseño
-
-Utilizar Python
-
-Utilizar Django
-
-Utilizar SQL como base de datos
-
-## 2.6 Documentación para el Usuario
-
-Manual de usuario básico.
-
-Guía rápida de referencia.
-
-Tutoriales de uso inicial en video.
-
-## 2.7 Supuestos y dependencias
-
-Se supone que los usuarios tienen acceso a dispositivos compatibles con la página.
-
-Se supone que las actualizaciones seguirán siendo compatibles con navegador y sistema operativo.
-
-Se supone que el sistema de inicio de sesión institucional podrá integrarse correctamente.
-
-Se supone que los usuarios tienen conexión a una red de internet.
+## 2.7 Suposiciones y dependencias
+- Los usuarios tienen conexión a internet
+- El servicio de correo institucional o SSO está disponible
+- La base de datos operará correctamente
+- Los administradores mantendrán información actualizada de salas y horarios

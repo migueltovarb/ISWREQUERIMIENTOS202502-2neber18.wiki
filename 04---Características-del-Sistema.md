@@ -8,9 +8,9 @@
 |--------|--------|
 | [HU_001](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/1) | Crear reserva de sala |
 | [HU_002](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/2) | Seleccionar fecha y hora de reserva |
-| [HU_003](HU_003) | Cancelar reserva |
-| [HU_004](HU_004) | Confirmar asistencia |
-| [HU_005](HU_005) | Ver historial de reservas |
+| [HU_003](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/3) | Cancelar reserva |
+| [HU_004](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/4) | Confirmar asistencia |
+| [HU_005](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/5) | Ver historial de reservas |
 
 ---
 
@@ -18,10 +18,10 @@
 
 | Código | Título |
 |--------|--------|
-| [HU_006](HU_006) | Notificación de reserva creada |
-| [HU_007](HU_007) | Recordatorio antes del inicio |
-| [HU_008](HU_008) | Notificación de cancelación |
-| [HU_009](HU_009) | Registro automático de inasistencias |
+| [HU_006](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/6) | Notificación de reserva creada |
+| [HU_007](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/7) | Recordatorio antes del inicio |
+| [HU_008](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/8) | Notificación de cancelación |
+| [HU_009](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/issues/9) | Registro automático de inasistencias |
 
 ---
 

@@ -4,7 +4,8 @@
 El sistema permitirá seleccionar una sala, elegir fecha y hora, confirmar asistencia, cancelar reservas y generar reportes de uso. El objetivo es organizar el acceso a los espacios y evitar conflictos de horario.
 
 ### Diagrama de contexto
-(Insertar la imagen del diagrama generado)
+<img width="921" height="614" alt="image" src="https://github.com/user-attachments/assets/9e5167ae-c796-4614-bcc7-d2af87b01d0d" />
+
 
 ---
 

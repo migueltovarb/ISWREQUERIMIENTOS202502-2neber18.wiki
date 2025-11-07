@@ -64,17 +64,4 @@
 
 ---
 
-## 4.3 Requisitos No Funcionales
 
-| Código | Descripción |
-|--------|-------------|
-| RNF01 | El sistema deberá soportar mínimo 200 usuarios concurrentes. |
-| RNF02 | El tiempo de respuesta no debe superar 3 segundos por consulta. |
-| RNF03 | La plataforma debe estar disponible 24/7 con 99% de uptime. |
-| RNF04 | La interfaz debe ser accesible desde móvil y escritorio. |
-| RNF05 | La comunicación debe ser segura mediante HTTPS. |
-| RNF06 | El sistema debe cumplir con normas de protección de datos personales. |
-| RNF07 | La base de datos deberá realizar copias de seguridad diarias. |
-| RNF08 | En caso de caída, el sistema debe recuperar datos automáticamente. |
-| RNF09 | El sistema integrará servicios institucionales mediante API o SSO. |
-| RNF10 | La experiencia de usuario debe ser intuitiva y amigable. |

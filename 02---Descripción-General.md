@@ -16,6 +16,8 @@ El sistema permitirá seleccionar una sala, elegir fecha y hora, confirmar asist
 - Notificaciones por correo y web
 - Reportes de ocupación
 - Gestión de salas (administración)
+<img width="658" height="653" alt="image" src="https://github.com/user-attachments/assets/5510f5c0-869b-46fb-b948-8962b44a89d3" />
+
 
 
 

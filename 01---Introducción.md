@@ -1,86 +1,41 @@
-# Sistema de Reservas de Salas Académicas
+# 1. Introducción
 
-## 1. Propósito
-El propósito de este software es permitir a estudiantes, docentes y personal administrativo reservar salas académicas dentro del horario institucional, consultar disponibilidad, cancelar reservas y recibir notificaciones de recordatorio.
+## 1.1 Propósito
+El propósito de este documento es describir los requerimientos del Sistema de Reservas de Salas Académicas. Este sistema permitirá gestionar la asignación y uso de salas dentro de la institución, facilitando la creación de reservas, confirmaciones, cancelaciones y administración de espacios.
 
-Este sistema busca optimizar el uso de los espacios, evitar conflictos de horarios y mantener control sobre las inasistencias o cancelaciones tardías.
+Este documento servirá como referencia para desarrolladores, administradores, docentes, revisores y cualquier persona involucrada en el diseño, implementación, pruebas y mantenimiento del sistema.
 
----
+## 1.2 Alcance
+El Sistema de Reservas de Salas Académicas permitirá:
 
-## 1.2 Audiencia Objetivo
-- Estudiantes
-- Docentes
-- Administradores
-- Desarrolladores y analistas
-- Personal académico administrativo
+- Crear reservas dentro del horario permitido (7:00 a.m. – 9:00 p.m.)
+- Confirmar o cancelar reservas
+- Registrar inasistencias y aplicar sanciones
+- Realizar reservas grupales
+- Gestionar salas, disponibilidad y reportes
+- Enviar notificaciones y recordatorios a usuarios
+- Integrarse con el sistema institucional mediante correo o SSO
 
----
+El sistema será accesible desde navegador web en computadoras y dispositivos móviles.
 
-## 1.3 Alcance
-El sistema permitirá:
-- Reservar salas
-- Consultar disponibilidad en tiempo real
-- Recibir notificaciones
-- Registrar asistencia e inasistencias
-- Generar reportes de uso
-1. Introducción
-1.1 Purpose
+## 1.3 Definiciones, acrónimos y abreviaturas
+| Término | Definición |
+|---------|-----------|
+| **Reserva** | Acción de apartar una sala en fecha y hora determinada para uso académico |
+| **SSO** | Inicio de sesión único para autenticación institucional |
+| **Administrador** | Usuario con permisos de gestión de salas, reportes y sanciones |
+| **Inasistencia** | Cuando un usuario no confirma ni asiste a su reserva programada |
+| **Correo institucional** | Cuenta oficial asignada por la institución a cada usuario |
 
-Este documento especifica los requisitos del sistema Sistema de Reservas de Salas Académicas.
-El objetivo del sistema es permitir a estudiantes, docentes y personal administrativo reservar salas de uso académico dentro de la institución, gestionando disponibilidad, horarios y sanciones.
-El alcance incluye módulos de autenticación, gestión de salas, creación de reservas, reportes y notificaciones.
+## 1.4 Referencias
+- Políticas internas de uso de salas académicas  
+- Normativas institucionales de privacidad y protección de datos  
+- Documentación técnica del SSO o API institucional
 
-1.2 Document Conventions
+## 1.5 Visión general del documento
+Este documento se organiza de la siguiente forma:
 
-Las historias de usuario se identifican como HU_XXX.
-
-Los requisitos se identifican como REQ-#.
-
-Los diagramas y wireframes siguen el estándar IEEE SRS.
-
-Palabras en negrita indican términos clave del sistema.
-
-1.3 Intended Audience and Reading Suggestions
-
-Este documento está dirigido a:
-
-Developers
-
-Administradores del sistema
-
-Personal académico
-
-Testers
-
-Diseñadores de UI/UX
-
-Se recomienda leer primero la descripción general (sección 2), luego los requisitos externos (sección 3) y posteriormente los requerimientos funcionales (sección 4).
-
-1.4 Product Scope
-
-El sistema permitirá:
-
-Consultar y reservar salas disponibles
-
-Registrar asistencia
-
-Cancelar reservas y generar sanciones por incumplimiento
-
-Administrar horarios, salas y reportes
-Beneficios principales:
-
-Organización de recursos institucionales
-
-Control y registro de uso
-
-Reducción de conflictos por disponibilidad
-
-1.5 References
-
-IEEE Software Requirements Specification Template (Karl Wiegers, 1999) 
-
-Template SRSsara
-
-Reglamentos internos de la institución
-
-Políticas de uso de recursos académicos
+- **Sección 1:** Introducción y descripción general del propósito del sistema
+- **Sección 2:** Descripción general del sistema, usuarios, ambiente y restricciones
+- **Sección 3:** Requisitos de interfaz externa (usuario, hardware y software)
+- **Sección 4:** Características y funcionalidades del sistema

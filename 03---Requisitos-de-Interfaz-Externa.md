@@ -1,58 +1,71 @@
-# 3. Requisitos de Interfaz Externa
+3. Requisitos de Interfaz Externa
+3.1 Interfaz de usuario
 
-## 3.1 Interfaces de usuario
-El sistema contará con una interfaz web accesible desde cualquier navegador moderno.  
-La pantalla principal mostrará las opciones según el tipo de usuario:
+El sistema contará con una interfaz web accesible desde navegadores modernos.
+Las características principales de la interfaz serán:
 
-- Crear nueva reserva
-- Ver reservas activas
-- Confirmar asistencia
-- Cancelar reservas
-- Administración de salas (solo administradores)
+Diseño responsivo adaptable a computadoras, tabletas y dispositivos móviles.
 
-La interfaz será responsiva, permitiendo su uso en computadoras, tabletas y dispositivos móviles.
+Formularios claros para creación, confirmación y cancelación de reservas.
 
-### Wireframes de pantallas principales
-- Pantalla de inicio
-<img width="400px" height="400px" alt="image" src="https://github.com/user-attachments/assets/aa4dd277-222e-4925-a300-ef1b15ed87aa" />
+Pantalla de inicio de sesión mediante correo institucional o SSO.
 
-- Crear nueva reserva
-<img width="400px" height="400px" alt="image" src="https://github.com/user-attachments/assets/02d7b892-8078-41ba-b590-4dfd83cacb3f" />
+Calendario visual para consultar disponibilidad de salas.
 
-- Ver reservas activas
-<img width="400px" height="400px" alt="image" src="https://github.com/user-attachments/assets/06d7fb1a-8b8c-441b-9489-e1797a456bbf" />
+Panel de administración para gestionar salas, horarios, reportes e inasistencias.
 
-- Administración de salas
-<img width="400px" height="400px" alt="image" src="https://github.com/user-attachments/assets/2df46d0e-9f1f-431f-b013-d9bf877fda44" />
+Mensajes de error y confirmación claros, consistentes y contextualizados.
 
+Menú de navegación visible y accesible para cada tipo de usuario.
 
-Los wireframes representan el diseño general de las pantallas e interacción del usuario con el sistema.
+Todos los componentes seguirán los lineamientos de usabilidad establecidos por la institución.
 
----
+3.2 Interfaz de hardware
 
-## 3.2 Interfaces de hardware
-- No requiere hardware especializado.
-- El sistema funcionará en:
-  - Computadoras de escritorio
-  - Portátiles
-  - Teléfonos inteligentes
-  - Tabletas
-- Se requiere conexión a internet y un navegador web.
+El sistema no requiere hardware especializado. Solo necesita:
 
----
+Dispositivos con capacidad de ejecutar un navegador (computadoras, portátiles, tabletas, celulares).
 
-## 3.3 Interfaces de software
-- Integración con:
-  - Sistema de correo institucional
-  - Sistema de autenticación institucional o SSO
-  - Base de datos SQL para almacenar reservas, usuarios y salas
-- Soporte para envío automático de correos y notificaciones internas.
+Acceso a red para enviar y recibir información del servidor.
 
----
+No se utilizarán periféricos adicionales.
 
-## 3.4 Interfaces de comunicación
-- Comunicación mediante protocolo **HTTPS**
-- Envío de notificaciones vía:
-  - Correo institucional
-  - Mensajería interna del sistema
-- Peticiones cliente-servidor mediante solicitudes HTTP/HTTPS
+3.3 Interfaz de software
+
+El sistema interactuará con los siguientes componentes externos:
+
+Servicio de correo institucional: para envío de notificaciones automáticas.
+
+Sistema SSO institucional (si aplica): autenticación centralizada de usuarios.
+
+Base de datos SQL: almacenamiento de reservas, usuarios, salas, reportes e historial.
+
+Servicios internos de la institución (opcional): APIs de horarios, autenticación o gestión académica.
+
+Los datos intercambiados incluirán:
+
+Información de usuarios (correo institucional, nombre, rol).
+
+Datos de reserva (sala, fecha, horario, estado).
+
+Información de notificaciones enviadas y recibidas.
+
+Registros de asistencia e historial de uso.
+
+3.4 Interfaz de comunicaciones
+
+El sistema utilizará protocolos estándar para la transmisión de datos:
+
+HTTP/HTTPS para comunicación segura entre cliente y servidor.
+
+SMTP para el envío de correos institucionales automatizados.
+
+JSON como formato principal para intercambio de datos entre frontend y backend.
+
+Además:
+
+Toda la información sensible se transmitirá mediante canales cifrados (HTTPS).
+
+El sistema deberá cumplir políticas institucionales de seguridad en red.
+
+Se garantizará la sincronización consistente de datos entre cliente y servidor.

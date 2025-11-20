@@ -1,10 +1,17 @@
-# 2. Descripción General
+2. Descripción General
+2.1 Perspectiva del producto
 
-## 2.1 Perspectiva del producto
-El Sistema de Reservas de Salas Académicas es una plataforma web que facilita la asignación y uso de salas dentro de la institución.  
-El sistema se integra con el correo institucional y, opcionalmente, con el SSO o API de usuarios para verificar identidad y pertenencia.
+El Sistema de Reservas de Salas Académicas es una plataforma web diseñada para gestionar la asignación, disponibilidad y uso de salas dentro de la institución. El producto operará como un sistema independiente, pero se integrará con servicios institucionales como el correo institucional y, opcionalmente, con el SSO o API de usuarios para verificación de identidad.
 
-El producto funcionará como soporte a la gestión académica institucional, permitiendo automatizar procesos que antes se realizaban manualmente.
+El sistema reemplaza procesos manuales de reserva y control de asistencia, ofreciendo automatización, trazabilidad y reportes. Además, interactúa con los siguientes actores externos:
+
+Usuarios académicos (estudiantes y docentes) que realizan reservas.
+
+Administradores institucionales, encargados de gestionar salas, reportes y sanciones.
+
+Servicios de autenticación institucional, utilizados para validar identidad.
+
+El siguiente diagrama ilustra el contexto general del sistema:
 <img width="500px" height="500px" alt="image" src="https://github.com/user-attachments/assets/9e5167ae-c796-4614-bcc7-d2af87b01d0d" />
 
 ## 2.2 Funciones del producto

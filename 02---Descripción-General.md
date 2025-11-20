@@ -75,7 +75,7 @@ El siguiente diagrama ilustra el contexto general del sistema:
 <p data-start="4685" data-end="4725">Analizar indicadores de uso y sanciones.</p>
 </li>
 </ul>
-<p data-start="4727" data-end="4783"><em data-start="4727" data-end="4783">(Tu diagrama de flujo NO va aquí, sino en el Anexo B.)</em></p>
+<p data-start="4727" data-end="4783"><em data-start="4727" data-end="4783">)</em></p>
 <hr data-start="4785" data-end="4788">
 <h2 data-start="4790" data-end="4841"><strong data-start="4793" data-end="4841">2.3 Clases y características de los usuarios</strong></h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">

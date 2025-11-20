@@ -1,41 +1,67 @@
-# 1. Introducción
+1. Introducción
+1.1 Propósito
 
-## 1.1 Propósito
-El propósito de este documento es describir los requerimientos del Sistema de Reservas de Salas Académicas. Este sistema permitirá gestionar la asignación y uso de salas dentro de la institución, facilitando la creación de reservas, confirmaciones, cancelaciones y administración de espacios.
+El propósito de este documento es especificar de manera completa y estructurada los requerimientos del Sistema de Reservas de Salas Académicas. Este documento servirá como referencia para desarrolladores, analistas, administradores, docentes, testers y demás interesados en el diseño, implementación, validación y mantenimiento del sistema.
 
-Este documento servirá como referencia para desarrolladores, administradores, docentes, revisores y cualquier persona involucrada en el diseño, implementación, pruebas y mantenimiento del sistema.
+1.2 Convenciones del Documento
 
-## 1.2 Alcance
-El Sistema de Reservas de Salas Académicas permitirá:
+Los requisitos se identificarán mediante la notación REQ-XX.
+Las palabras clave se interpretan así:
 
-- Crear reservas dentro del horario permitido (7:00 a.m. – 9:00 p.m.)
-- Confirmar o cancelar reservas
-- Registrar inasistencias y aplicar sanciones
-- Realizar reservas grupales
-- Gestionar salas, disponibilidad y reportes
-- Enviar notificaciones y recordatorios a usuarios
-- Integrarse con el sistema institucional mediante correo o SSO
+Debe: requisito obligatorio.
 
-El sistema será accesible desde navegador web en computadoras y dispositivos móviles.
+Debería: requisito recomendable.
 
-## 1.3 Definiciones, acrónimos y abreviaturas
-| Término | Definición |
-|---------|-----------|
-| **Reserva** | Acción de apartar una sala en fecha y hora determinada para uso académico |
-| **SSO** | Inicio de sesión único para autenticación institucional |
-| **Administrador** | Usuario con permisos de gestión de salas, reportes y sanciones |
-| **Inasistencia** | Cuando un usuario no confirma ni asiste a su reserva programada |
-| **Correo institucional** | Cuenta oficial asignada por la institución a cada usuario |
+Podrá: funcionalidad opcional.
 
-## 1.4 Referencias
-- Políticas internas de uso de salas académicas  
-- Normativas institucionales de privacidad y protección de datos  
-- Documentación técnica del SSO o API institucional
+Los diagramas, tablas y modelos seguirán los lineamientos establecidos por el curso y la institución. La estructura y numeración corresponde al estándar del Software Requirements Specification (SRS) de Karl Wiegers.
 
-## 1.5 Visión general del documento
-Este documento se organiza de la siguiente forma:
+1.3 Audiencia prevista y sugerencias de lectura
 
-- **Sección 1:** Introducción y descripción general del propósito del sistema
-- **Sección 2:** Descripción general del sistema, usuarios, ambiente y restricciones
-- **Sección 3:** Requisitos de interfaz externa (usuario, hardware y software)
-- **Sección 4:** Características y funcionalidades del sistema
+Este documento está dirigido a:
+
+Desarrolladores del sistema
+
+Equipo de análisis y diseño
+
+Administradores institucionales
+
+Docentes y personal académico
+
+Equipo de pruebas
+
+Revisores técnicos
+
+Se recomienda iniciar con la Sección 1 para comprender el propósito del sistema, continuar con la Sección 2 para conocer los usuarios y contexto operativo, y revisar la Sección 4 para el detalle de los requisitos funcionales.
+
+1.4 Alcance del Producto
+
+El Sistema de Reservas de Salas Académicas permitirá gestionar la disponibilidad y asignación de salas institucionales. Las funciones principales incluyen:
+
+Consultar disponibilidad de salas
+
+Crear, confirmar y cancelar reservas
+
+Registrar inasistencias y aplicar sanciones
+
+Administrar salas, horarios y recursos
+
+Generar reportes de uso
+
+Enviar notificaciones a los usuarios
+
+Integrarse con el sistema institucional mediante correo o SSO
+
+El sistema será accesible desde navegadores web en computadoras y dispositivos móviles.
+
+1.5 Referencias
+
+Políticas institucionales de uso de salas académicas
+
+Normativas de privacidad y protección de datos
+
+Documentación técnica del sistema de autenticación SSO
+
+Software Requirements Specification Template – Karl E. Wiegers (1999) 
+
+Template SRS

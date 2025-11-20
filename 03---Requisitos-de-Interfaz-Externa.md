@@ -2,70 +2,69 @@
 3.1 Interfaz de usuario
 
 El sistema contará con una interfaz web accesible desde navegadores modernos.
-Las características principales de la interfaz serán:
+Principales características:
 
 Diseño responsivo adaptable a computadoras, tabletas y dispositivos móviles.
 
-Formularios claros para creación, confirmación y cancelación de reservas.
+Formulario para creación, confirmación y cancelación de reservas.
 
-Pantalla de inicio de sesión mediante correo institucional o SSO.
+Inicio de sesión mediante correo institucional o SSO.
 
-Calendario visual para consultar disponibilidad de salas.
+Calendario visual para consultar la disponibilidad de salas.
 
-Panel de administración para gestionar salas, horarios, reportes e inasistencias.
+Panel para que administradores gestionen salas, horarios, reportes e inasistencias.
 
-Mensajes de error y confirmación claros, consistentes y contextualizados.
+Notificaciones y mensajes de error claros y consistentes.
 
-Menú de navegación visible y accesible para cada tipo de usuario.
-
-Todos los componentes seguirán los lineamientos de usabilidad establecidos por la institución.
+Menú de navegación visible y organizado según el rol del usuario.
 
 3.2 Interfaz de hardware
 
-El sistema no requiere hardware especializado. Solo necesita:
+El sistema no requiere hardware especializado.
+Los requisitos mínimos son:
 
-Dispositivos con capacidad de ejecutar un navegador (computadoras, portátiles, tabletas, celulares).
+Dispositivo con capacidad para ejecutar un navegador web.
 
-Acceso a red para enviar y recibir información del servidor.
+Acceso a internet para enviar y recibir datos.
 
-No se utilizarán periféricos adicionales.
+No se utilizarán periféricos adicionales ni hardware exclusivo.
 
 3.3 Interfaz de software
 
-El sistema interactuará con los siguientes componentes externos:
+El sistema interactuará con:
 
-Servicio de correo institucional: para envío de notificaciones automáticas.
+Correo institucional: envío de mensajes y recordatorios automáticos.
 
-Sistema SSO institucional (si aplica): autenticación centralizada de usuarios.
+SSO institucional (si aplica): autenticación centralizada de usuarios.
 
-Base de datos SQL: almacenamiento de reservas, usuarios, salas, reportes e historial.
+Base de datos SQL: almacenamiento de reservas, salas, usuarios y reportes.
 
-Servicios internos de la institución (opcional): APIs de horarios, autenticación o gestión académica.
+APIs institucionales (opcional): validación de identidad o sincronización de horarios.
 
-Los datos intercambiados incluirán:
+Datos intercambiados:
 
-Información de usuarios (correo institucional, nombre, rol).
+Credenciales de usuario (correo institucional).
 
-Datos de reserva (sala, fecha, horario, estado).
+Datos de reserva (sala, fecha, hora, estado).
 
-Información de notificaciones enviadas y recibidas.
+Información de notificaciones enviadas.
 
-Registros de asistencia e historial de uso.
+Historial de uso y asistencia.
 
 3.4 Interfaz de comunicaciones
 
-El sistema utilizará protocolos estándar para la transmisión de datos:
+El sistema utilizará protocolos estándar:
 
-HTTP/HTTPS para comunicación segura entre cliente y servidor.
+HTTPS: comunicación segura entre cliente y servidor.
 
-SMTP para el envío de correos institucionales automatizados.
+SMTP: envío de correos institucionales automáticos.
 
-JSON como formato principal para intercambio de datos entre frontend y backend.
+JSON: formato principal para intercambio de datos.
 
 Además:
 
-Toda la información sensible se transmitirá mediante canales cifrados (HTTPS).
+Toda la información sensible se transmitirá cifrada.
 
-El sistema deberá cumplir políticas institucionales de seguridad en red.
+El sistema cumplirá las políticas institucionales de seguridad en red.
 
-Se garantizará la sincronización consistente de datos entre cliente y servidor.
+Se garantizará coherencia entre frontend y backend mediante sincronización adecuada.

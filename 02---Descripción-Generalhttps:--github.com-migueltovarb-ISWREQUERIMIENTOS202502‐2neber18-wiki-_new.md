@@ -33,7 +33,7 @@ El producto servirá como apoyo a la gestión académica institucional, reemplaz
 <p data-start="1287" data-end="1314">Permitir reservas grupales.</p>
 </li>
 </ul>
-<p data-start="1316" data-end="1364"><em data-start="1316" data-end="1364">(Tu diagrama de flujo va luego en el Anexo B.)</em></p>
+<p data-start="1316" data-end="1364"><em data-start="1316" data-end="1364">()</em></p>
 <hr data-start="1366" data-end="1369">
 <h2 data-start="1371" data-end="1422"><strong data-start="1374" data-end="1422">2.3 Clases y características de los usuarios</strong></h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">

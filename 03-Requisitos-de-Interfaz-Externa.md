@@ -20,13 +20,13 @@ El sistema contará con una interfaz web accesible desde navegadores modernos. S
 
 ---
 
-# 🎨 3.1.1 Style Tile (Estilo Visual)
+#  3.1.1 Style Tile (Estilo Visual)
 
 Este Style Tile define la identidad visual del **Sistema de Reserva de Salas Académicas**, asegurando uniformidad y coherencia en todas sus páginas y componentes.
 
 ---
 
-## 🎨 Paleta de Colores
+##  Paleta de Colores
 
 | Rol | Color | Código |
 |-----|--------|---------|
@@ -44,11 +44,10 @@ Este Style Tile define la identidad visual del **Sistema de Reserva de Salas Aca
 | **Títulos y encabezados** | Roboto | Bold |
 | **Contenido general** | Roboto | Regular |
 
-> *Las fuentes deben importarse desde Google Fonts o mediante CDN.*
 
 ---
 
-## 🔘 Botones
+##  Botones
 
 ### **Botón Primario**
 - Fondo: Azul institucional (`#1E88E5`)
@@ -79,7 +78,6 @@ Este Style Tile define la identidad visual del **Sistema de Reserva de Salas Aca
   - Usuarios → silueta  
   - Reportes → documento o gráfica lineal
 
-> Se recomienda usar Material Icons, Feather Icons o Lucide Icons.
 
 ---
 
@@ -106,7 +104,7 @@ Este Style Tile define la identidad visual del **Sistema de Reserva de Salas Aca
 
 ---
 
-## 📑 Ejemplo de Estilo Aplicado (Descripción)
+## 📑 Ejemplo de Estilo Aplicado 
 
 - La navegación usa fondo azul con texto blanco.
 - Los botones principales destacan en azul con bordes redondeados.

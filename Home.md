@@ -28,5 +28,5 @@ Este documento describe:
 ### [01 — Introducción](01-Introducción)
 ### [02 — Descripción General](02-Descripción-General)
 ### [03 — Requisitos de Interfaz Externa](3-Requisitos-de-Interfaz-Externa)
-### [04 — Características del Sistema](04-Requisitos-Funcionales)
+### [04 — Características del Sistema](04-[Requisitos-Funcionales](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/wiki/04---Caracter%C3%ADsticas-del-Sistema))
 ### [05 — Requisitos No Funcionales](05-Requisitos-No-Funcionales)

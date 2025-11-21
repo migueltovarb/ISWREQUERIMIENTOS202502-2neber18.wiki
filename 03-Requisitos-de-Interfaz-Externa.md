@@ -2,70 +2,109 @@
 3.1 Interfaz de usuario
 
 El sistema contará con una interfaz web accesible desde navegadores modernos.
-Las características principales de la interfaz serán:
+Las características principales son:
 
 Diseño responsivo adaptable a computadoras, tabletas y dispositivos móviles.
 
-Formularios claros para creación, confirmación y cancelación de reservas.
+Formularios claros para crear, confirmar y cancelar reservas.
 
 Pantalla de inicio de sesión mediante correo institucional o SSO.
 
 Calendario visual para consultar disponibilidad de salas.
 
-Panel de administración para gestionar salas, horarios, reportes e inasistencias.
+Panel exclusivo para administradores con opciones de gestión de salas, horarios, reportes e inasistencias.
 
-Mensajes de error y confirmación claros, consistentes y contextualizados.
+Navegación organizada por rol (estudiante, docente, administrador).
 
-Menú de navegación visible y accesible para cada tipo de usuario.
+Mensajes de confirmación, error y advertencia consistentes y visibles.
 
-Todos los componentes seguirán los lineamientos de usabilidad establecidos por la institución.
+Style Tile (estilo visual)
+
+Para garantizar coherencia visual en la plataforma, se establece el siguiente estilo:
+
+● Paleta de colores
+
+Azul institucional (primario): #1E88E5
+
+Naranja de acento (secundario): #FFB300
+
+Gris claro para tarjetas: #F5F5F5
+
+Gris oscuro para fondos: #212121
+
+● Tipografía
+
+Títulos: Roboto Bold
+
+Contenido: Roboto Regular
+
+● Botones
+
+Primario: fondo azul, texto blanco, borde redondeado.
+
+Secundario: borde azul, fondo blanco, texto azul.
+
+Hover: sombra ligera + tono más oscuro del primario.
+
+● Iconografía
+
+Estilo lineal (outline).
+
+Usados para: reservas, notificaciones, salas, usuarios y reportes.
 
 3.2 Interfaz de hardware
 
-El sistema no requiere hardware especializado. Solo necesita:
+El sistema no requiere hardware especializado.
+Los requisitos mínimos son:
 
-Dispositivos con capacidad de ejecutar un navegador (computadoras, portátiles, tabletas, celulares).
+Dispositivo con navegador web funcional (PC, portátil, tablet o smartphone).
 
-Acceso a red para enviar y recibir información del servidor.
+Conexión estable a internet para recibir y enviar datos.
 
-No se utilizarán periféricos adicionales.
+No se utilizan escáneres, sensores ni periféricos especializados.
 
 3.3 Interfaz de software
 
-El sistema interactuará con los siguientes componentes externos:
+El sistema interactuará con los siguientes servicios externos:
 
-Servicio de correo institucional: para envío de notificaciones automáticas.
+Servicio de autenticación institucional (SSO):
+Para validar la identidad de estudiantes, docentes y administradores.
 
-Sistema SSO institucional (si aplica): autenticación centralizada de usuarios.
+Servicio de correo institucional:
+Para enviar notificaciones de creación, cancelación, recordatorios e inasistencias.
 
-Base de datos SQL: almacenamiento de reservas, usuarios, salas, reportes e historial.
+APIs institucionales (si están disponibles):
+Para sincronizar datos de usuarios, horarios o información académica.
 
-Servicios internos de la institución (opcional): APIs de horarios, autenticación o gestión académica.
+Datos intercambiados
 
-Los datos intercambiados incluirán:
+Datos de usuario: correo institucional, nombre, rol.
 
-Información de usuarios (correo institucional, nombre, rol).
+Datos de reserva: sala, fecha, hora, estado.
 
-Datos de reserva (sala, fecha, horario, estado).
+Mensajes y alertas enviados al correo institucional.
 
-Información de notificaciones enviadas y recibidas.
+Confirmaciones de asistencia.
 
-Registros de asistencia e historial de uso.
+(Nota: la Base de Datos SQL se moverá correctamente a la Sección 5 como requisito no funcional.)
 
 3.4 Interfaz de comunicaciones
 
-El sistema utilizará protocolos estándar para la transmisión de datos:
+El sistema requiere los siguientes protocolos:
 
-HTTP/HTTPS para comunicación segura entre cliente y servidor.
+HTTPS:
+Utilizado para comunicación segura entre cliente y servidor.
 
-SMTP para el envío de correos institucionales automatizados.
+SMTP:
+Utilizado para el envío de correos institucionales.
 
-JSON como formato principal para intercambio de datos entre frontend y backend.
+JSON:
+Formato principal para intercambio de datos entre frontend y backend.
 
-Además:
+Requisitos del canal de comunicación
 
-Toda la información sensible se transmitirá mediante canales cifrados (HTTPS).
+Toda información sensible debe transmitirse cifrada.
 
-El sistema deberá cumplir políticas institucionales de seguridad en red.
+El sistema debe cumplir las políticas internas de seguridad en red.
 
-Se garantizará la sincronización consistente de datos entre cliente y servidor.
+Se debe garantizar sincronización precisa entre los módulos del sistema.

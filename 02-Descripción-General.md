@@ -16,7 +16,7 @@
 </li>
 </ul>
 <p data-start="3679" data-end="3741">El siguiente diagrama ilustra el contexto general del sistema:</p>
-<p data-start="3743" data-end="3789"><em data-start="3743" data-end="3789">(Aquí dejas tu diagrama tal como lo tienes.)</em></p>
+<p data-start="3743" data-end="3789"><em data-start="3743" data-end="3789"><img width="1002" height="658" alt="Captura de pantalla 2025-11-06 221952" src="https://github.com/user-attachments/assets/2b548e5d-f932-4b4a-9b4b-bb00f2a90927" /></em></p>
 <hr data-start="3791" data-end="3794">
 <h2 data-start="3796" data-end="3829"><strong data-start="3799" data-end="3829">2.2 Funciones del producto</strong></h2>
 <p data-start="3830" data-end="3902">El sistema proporcionará las siguientes funciones agrupadas por módulos:</p>

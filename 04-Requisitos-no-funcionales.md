@@ -1,85 +1,54 @@
 5. Requisitos No Funcionales
 
-Los requisitos no funcionales establecen las propiedades de calidad y restricciones que debe cumplir el sistema para asegurar un funcionamiento estable, seguro y eficiente.
+El sistema deberá cumplir con los siguientes requisitos no funcionales, organizados por categoría:
 
 5.1 Rendimiento
-Tiempo de respuesta
 
-El sistema debe responder a cualquier acción del usuario en menos de 2 segundos.
+El sistema debe permitir cargar la disponibilidad de salas en menos de 2 segundos.
 
-La carga del calendario y disponibilidad no debe superar los 3 segundos.
+Las acciones principales (crear reserva, cancelar, confirmar asistencia) deben ejecutarse en un máximo de 3 segundos.
 
-Capacidad
+El sistema debe soportar al menos 200 usuarios concurrentes sin pérdida de rendimiento.
 
-Debe soportar al menos 200 usuarios concurrentes sin degradación perceptible.
+5.2 Seguridad
 
-Las consultas de disponibilidad deben ejecutarse incluso bajo alta demanda.
+Toda comunicación entre el cliente y el servidor debe realizarse a través de HTTPS.
 
-Eficiencia
+La autenticación debe realizarse exclusivamente con correo institucional o SSO.
 
-Crear, cancelar o confirmar reservas debe tomar menos de 1 segundo en el servidor.
+Los datos sensibles (credenciales, información del usuario, historial) deben permanecer cifrados según políticas institucionales.
 
-5.2 Confiabilidad
-Disponibilidad
+El sistema debe cumplir las normas internas de seguridad de la información de la institución.
 
-El sistema deberá estar operativo el 99% del tiempo, excluyendo mantenimientos programados.
+5.3 Usabilidad
 
-Tolerancia a fallos
+La interfaz debe ser intuitiva, con navegación clara por rol (estudiante, docente, administrador).
 
-Debe recuperar sesiones activas ante fallos temporales de red.
+El sistema debe ser accesible para cualquier usuario sin necesidad de manual avanzado.
 
-Las reservas, asistencias y usuarios no deben perderse ante reinicios o fallos eléctricos.
+Los textos deben ser legibles y consistentes, siguiendo el Style Tile definido (tipografía Roboto, colores institucionales).
 
-Integridad
+Debe incluir mensajes claros de error, advertencia y confirmación.
 
-Los cambios en una reserva deben reflejarse inmediatamente para evitar duplicados o inconsistencias.
+5.4 Confiabilidad
 
-5.3 Seguridad
-Autenticación
+El sistema debe garantizar un tiempo de disponibilidad mayor al 97%.
 
-El acceso debe realizarse únicamente mediante correo institucional o SSO institucional.
+En caso de fallo, el sistema debe recuperar el estado de las reservas sin pérdida de información.
 
-Cifrado
+Debe evitar duplicidad de reservas mediante validaciones estrictas en BD.
 
-Toda comunicación deberá realizarse bajo HTTPS.
+5.5 Mantenibilidad
 
-Las credenciales nunca deben almacenarse en texto plano.
+El código deberá estar estructurado siguiendo buenas prácticas de Django (MTV, modularidad, reutilización).
 
-Control de acceso
+La documentación técnica debe estar disponible para futuros mantenimientos.
 
-Los permisos deben diferenciar entre estudiantes, docentes y administradores.
+El sistema debe permitir agregar nuevas salas, módulos o reglas sin reescribir la estructura base.
 
-Los módulos de gestión (salas, reportes, horarios) deben estar restringidos al administrador.
+5.6 Portabilidad
 
-Auditoría
-
-El sistema debe registrar automáticamente:
-
-creación y cancelación de reservas
-
-confirmaciones e inasistencias
-
-acciones administrativas
-
-5.4 Mantenibilidad
-Documentación
-
-Debe incluir documentación técnica, guía rápida y manual de usuario.
-
-Modularidad
-
-La arquitectura debe organizarse en módulos (reservas, usuarios, notificaciones, administración).
-
-Actualizaciones
-
-Las actualizaciones no deben requerir eliminar datos existentes.
-
-Debe permitir agregar nuevas salas o reglas sin reescribir todo el sistema.
-
-5.5 Portabilidad
-Compatibilidad
-
-Compatible con las versiones recientes de:
+El sistema debe funcionar correctamente en navegadores modernos:
 
 Chrome
 
@@ -89,50 +58,22 @@ Edge
 
 Safari
 
-Adaptabilidad
+Debe adaptarse correctamente a computadores, tabletas y dispositivos móviles (diseño responsivo).
 
-Totalmente responsivo en:
+5.7 Base de Datos
 
-PC
+(Este punto es muy importante porque tu profe te lo criticó en el punto 3 por ponerlo en la parte equivocada)
 
-Laptop
+La base de datos será SQL obligatoria para todas las operaciones.
 
-Tablet
+Toda la información se almacenará de forma consistente: usuarios, salas, reservas e inasistencias.
 
-Smartphones
+La base de datos debe estar normalizada y permitir integridad en las transacciones.
 
-Multiplataforma
+5.8 Dependencias Operativas
 
-El backend debe poder ejecutarse tanto en Linux como Windows.
+El sistema depende del funcionamiento del SSO o del correo institucional.
 
-5.6 Usabilidad
-Accesibilidad
+Se requiere que la red institucional permita acceso externo al servidor del sistema.
 
-Tamaño mínimo de letra: 14px.
-
-Contrastes adecuados según estándares WCAG.
-
-Facilidad de uso
-
-El usuario debe aprender a usar el sistema en menos de 10 minutos.
-
-Interacción
-
-Mensajes de error, advertencia y confirmación deben ser visibles y fáciles de entender.
-
-5.7 Restricciones de Diseño
-Tecnologías
-
-Backend desarrollado en Python con Django.
-
-Base de datos
-
-Uso obligatorio de una base de datos SQL (PostgreSQL recomendado).
-
-Red
-
-Requiere conexión a internet y navegador actualizado.
-
-Normativas institucionales
-
-Debe respetar las políticas de seguridad, privacidad y protección de datos de la institución.
+Los administradores deberán mantener actualizada la información de salas.

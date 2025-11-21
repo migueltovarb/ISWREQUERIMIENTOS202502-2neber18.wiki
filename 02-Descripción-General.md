@@ -82,10 +82,9 @@
 <p data-start="4685" data-end="4725">Analizar indicadores de uso y sanciones.</p>
 </li>
 </ul>
-<p data-start="4727" data-end="4783"><em data-start="4727" data-end="4783">()</em></p>
 <hr data-start="4785" data-end="4788">
 
-<img width="3685" height="1966" alt="image" src="https://github.com/user-attachments/assets/b9f3cbd3-5dd3-4d1f-b62d-d7d750bc7010" />
+<img width="1280px" height="720px" alt="image" src="https://github.com/user-attachments/assets/b9f3cbd3-5dd3-4d1f-b62d-d7d750bc7010" />
 
 <h2 data-start="4790" data-end="4841"><strong data-start="4793" data-end="4841">2.3 Clases y características de los usuarios</strong></h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">

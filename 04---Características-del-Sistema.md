@@ -64,4 +64,25 @@
 
 ---
 
+#### Style Tile de la interfaz de usuario
+
+- **Paleta de colores:**
+  - Color primario: Azul #1E88E5 (encabezados, botones principales).
+  - Color secundario: Naranja #FFB300 (mensajes destacados, estados).
+  - Color neutro claro: #F5F5F5 (fondos de tarjetas).
+  - Color neutro oscuro: #212121 (fondo general).
+
+- **Tipografía:**
+  - Títulos y encabezados: *Roboto Bold* o similar sans-serif.
+  - Texto de contenido: *Roboto Regular* o similar sans-serif.
+
+- **Botones:**
+  - Botón primario: fondo azul, texto blanco, bordes redondeados.
+  - Botón secundario: borde azul, texto azul, fondo blanco.
+  - Efecto hover: ligera sombra y oscurecimiento del color.
+
+- **Iconografía:**
+  - Iconos simples lineales (estilo outline) para reservas, salas, usuarios y notificaciones.
+
+
 

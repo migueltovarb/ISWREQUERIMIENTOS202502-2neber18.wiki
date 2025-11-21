@@ -1,149 +1,138 @@
 5. Requisitos No Funcionales
 
-Los requisitos no funcionales describen las propiedades de calidad, restricciones y criterios que debe cumplir el sistema para garantizar un funcionamiento adecuado, seguro y estable.
+Los requisitos no funcionales establecen las propiedades de calidad y restricciones que debe cumplir el sistema para asegurar un funcionamiento estable, seguro y eficiente.
 
 5.1 Rendimiento
+Tiempo de respuesta
 
-Tiempo de respuesta:
+El sistema debe responder a cualquier acción del usuario en menos de 2 segundos.
 
-El sistema debe responder a cualquier interacción del usuario en un tiempo máximo de 2 segundos bajo condiciones normales de carga.
+La carga del calendario y disponibilidad no debe superar los 3 segundos.
 
-La carga de la vista de calendario y disponibilidad no debe superar los 3 segundos, incluso con múltiples salas registradas.
+Capacidad
 
-Capacidad del sistema:
+Debe soportar al menos 200 usuarios concurrentes sin degradación perceptible.
 
-El sistema debe soportar al menos 200 usuarios concurrentes sin degradación significativa del rendimiento.
+Las consultas de disponibilidad deben ejecutarse incluso bajo alta demanda.
 
-Las consultas de disponibilidad deben manejar solicitudes simultáneas de estudiantes y docentes.
+Eficiencia
 
-Eficiencia del servidor:
-
-Las operaciones de creación, cancelación y confirmación de reservas deben ejecutarse en menos de 1 segundo.
+Crear, cancelar o confirmar reservas debe tomar menos de 1 segundo en el servidor.
 
 5.2 Confiabilidad
+Disponibilidad
 
-Disponibilidad:
+El sistema deberá estar operativo el 99% del tiempo, excluyendo mantenimientos programados.
 
-El sistema debe estar disponible el 99% del tiempo, excluyendo periodos programados de mantenimiento.
+Tolerancia a fallos
 
-Tolerancia a fallos:
+Debe recuperar sesiones activas ante fallos temporales de red.
 
-El sistema debe recuperar automáticamente sesiones activas en caso de fallos temporales de red.
+Las reservas, asistencias y usuarios no deben perderse ante reinicios o fallos eléctricos.
 
-Los datos críticos (reservas, usuarios, asistencias) deben conservarse incluso si ocurre un apagón o interrupción.
+Integridad
 
-Integridad de datos:
-
-Las reservas creadas o canceladas deben reflejarse inmediatamente en la base de datos para evitar duplicidad o inconsistencias.
+Los cambios en una reserva deben reflejarse inmediatamente para evitar duplicados o inconsistencias.
 
 5.3 Seguridad
+Autenticación
 
-Autenticación:
+El acceso debe realizarse únicamente mediante correo institucional o SSO institucional.
 
-El ingreso al sistema debe realizarse únicamente mediante correo institucional o SSO institucional.
+Cifrado
 
-Cifrado:
+Toda comunicación deberá realizarse bajo HTTPS.
 
-Toda comunicación debe realizarse mediante HTTPS.
+Las credenciales nunca deben almacenarse en texto plano.
 
-Las contraseñas no deben almacenarse en texto plano.
+Control de acceso
 
-Control de acceso:
+Los permisos deben diferenciar entre estudiantes, docentes y administradores.
 
-El sistema debe diferenciar permisos entre estudiantes, docentes y administradores.
+Los módulos de gestión (salas, reportes, horarios) deben estar restringidos al administrador.
 
-Los módulos de administración (salas, reportes, sanciones) deben estar restringidos únicamente a administradores.
-
-Auditoría:
+Auditoría
 
 El sistema debe registrar automáticamente:
 
-creación de reservas
+creación y cancelación de reservas
 
-cancelaciones
+confirmaciones e inasistencias
 
-inasistencias
-
-cambios realizados por administradores
+acciones administrativas
 
 5.4 Mantenibilidad
+Documentación
 
-Documentación:
+Debe incluir documentación técnica, guía rápida y manual de usuario.
 
-El sistema debe incluir documentación técnica, manual de usuario y guía rápida accesibles desde la plataforma.
+Modularidad
 
-Modularidad:
+La arquitectura debe organizarse en módulos (reservas, usuarios, notificaciones, administración).
 
-El código debe estar organizado en módulos independientes (reservas, usuarios, notificaciones, administración).
+Actualizaciones
 
-Facilidad de actualización:
+Las actualizaciones no deben requerir eliminar datos existentes.
 
-Las actualizaciones del sistema no deben requerir la eliminación de datos existentes.
-
-Deben poder añadirse nuevas salas o reglas sin modificar todo el sistema.
+Debe permitir agregar nuevas salas o reglas sin reescribir todo el sistema.
 
 5.5 Portabilidad
+Compatibilidad
 
-Compatibilidad con navegadores:
+Compatible con las versiones recientes de:
 
-El sistema debe funcionar en las versiones recientes de:
+Chrome
 
-Google Chrome
+Firefox
 
-Mozilla Firefox
-
-Microsoft Edge
+Edge
 
 Safari
 
-Adaptabilidad:
+Adaptabilidad
 
-El sistema debe ser completamente responsivo y visualmente funcional en:
+Totalmente responsivo en:
 
-computadoras
+PC
 
-tablets
+Laptop
 
-teléfonos móviles
+Tablet
 
-Implementación en distintos entornos:
+Smartphones
 
-El backend debe poder funcionar tanto en servidores Linux como Windows.
+Multiplataforma
+
+El backend debe poder ejecutarse tanto en Linux como Windows.
 
 5.6 Usabilidad
+Accesibilidad
 
-Curva de aprendizaje:
+Tamaño mínimo de letra: 14px.
 
-El usuario promedio debe poder aprender a usar el sistema en menos de 10 minutos.
+Contrastes adecuados según estándares WCAG.
 
-Accesibilidad:
+Facilidad de uso
 
-Debe haber contraste adecuado entre texto y fondo.
+El usuario debe aprender a usar el sistema en menos de 10 minutos.
 
-Tamaño mínimo de fuente: 14px.
+Interacción
 
-Botones grandes y legibles.
-
-Interacción:
-
-Los mensajes de error, advertencia y confirmación deben ser visibles y claros.
-
-Cualquier error debe mostrar una instrucción para resolverlo.
+Mensajes de error, advertencia y confirmación deben ser visibles y fáciles de entender.
 
 5.7 Restricciones de Diseño
+Tecnologías
 
-Lenguaje y Framework:
+Backend desarrollado en Python con Django.
 
-El sistema debe implementarse utilizando Python con Django para el backend.
+Base de datos
 
-Base de datos:
+Uso obligatorio de una base de datos SQL (PostgreSQL recomendado).
 
-Debe utilizarse una base de datos SQL (PostgreSQL recomendado).
-
-Navegador obligatorio:
+Red
 
 Requiere conexión a internet y navegador actualizado.
 
-Integración institucional:
+Normativas institucionales
 
-El sistema debe respetar políticas de protección de datos y seguridad de la institución.
+Debe respetar las políticas de seguridad, privacidad y protección de datos de la institución.

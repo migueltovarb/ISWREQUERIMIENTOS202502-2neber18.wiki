@@ -1,79 +1,75 @@
 5. Requisitos No Funcionales
 
-El sistema deberá cumplir con los siguientes requisitos no funcionales, organizados por categoría:
+Los requisitos no funcionales definen los atributos de calidad y restricciones técnicas que debe cumplir el Sistema de Reservas de Salas Académicas.
 
 5.1 Rendimiento
 
-El sistema debe permitir cargar la disponibilidad de salas en menos de 2 segundos.
+RNF-01: El sistema debe cargar la disponibilidad de salas en un tiempo máximo de 2 segundos.
 
-Las acciones principales (crear reserva, cancelar, confirmar asistencia) deben ejecutarse en un máximo de 3 segundos.
+RNF-02: Las operaciones principales (crear, cancelar y confirmar reservas) deben ejecutarse en un máximo de 3 segundos.
 
-El sistema debe soportar al menos 200 usuarios concurrentes sin pérdida de rendimiento.
+RNF-03: El sistema debe soportar al menos 200 usuarios concurrentes sin afectar su rendimiento.
 
 5.2 Seguridad
 
-Toda comunicación entre el cliente y el servidor debe realizarse a través de HTTPS.
+RNF-04: Toda comunicación entre cliente y servidor debe realizarse mediante el protocolo HTTPS.
 
-La autenticación debe realizarse exclusivamente con correo institucional o SSO.
+RNF-05: El acceso al sistema debe realizarse exclusivamente mediante correo institucional o SSO.
 
-Los datos sensibles (credenciales, información del usuario, historial) deben permanecer cifrados según políticas institucionales.
+RNF-06: Los datos sensibles deben ser almacenados y transmitidos utilizando cifrado aprobado por la institución.
 
-El sistema debe cumplir las normas internas de seguridad de la información de la institución.
+RNF-07: El sistema debe cumplir las políticas institucionales de seguridad y protección de datos.
+
+RNF-08: Los intentos de acceso no autorizado deben ser registrados para auditoría.
 
 5.3 Usabilidad
 
-La interfaz debe ser intuitiva, con navegación clara por rol (estudiante, docente, administrador).
+RNF-09: La interfaz debe ser intuitiva y organizada por roles (estudiante, docente, administrador).
 
-El sistema debe ser accesible para cualquier usuario sin necesidad de manual avanzado.
+RNF-10: El sistema debe ser completamente responsivo y adaptarse a computadoras, tabletas y dispositivos móviles.
 
-Los textos deben ser legibles y consistentes, siguiendo el Style Tile definido (tipografía Roboto, colores institucionales).
+RNF-11: La tipografía, colores y elementos visuales deben seguir el Style Tile definido para el sistema.
 
-Debe incluir mensajes claros de error, advertencia y confirmación.
+RNF-12: Los mensajes de error, confirmación y advertencia deben ser claros y consistentes.
+
+RNF-13: La interfaz debe garantizar contraste adecuado para asegurar legibilidad.
 
 5.4 Confiabilidad
 
-El sistema debe garantizar un tiempo de disponibilidad mayor al 97%.
+RNF-14: El sistema debe mantener una disponibilidad mínima anual del 97%.
 
-En caso de fallo, el sistema debe recuperar el estado de las reservas sin pérdida de información.
+RNF-15: El sistema debe recuperar el estado de las reservas en caso de fallos sin pérdida de información.
 
-Debe evitar duplicidad de reservas mediante validaciones estrictas en BD.
+RNF-16: El sistema debe evitar la duplicidad de reservas mediante validaciones en tiempo real.
+
+RNF-17: Los errores técnicos deben registrarse en archivos de log accesibles solo para administradores autorizados.
 
 5.5 Mantenibilidad
 
-El código deberá estar estructurado siguiendo buenas prácticas de Django (MTV, modularidad, reutilización).
+RNF-18: El sistema debe desarrollarse de forma modular para facilitar la actualización y mantenimiento.
 
-La documentación técnica debe estar disponible para futuros mantenimientos.
+RNF-19: El código fuente debe estar documentado siguiendo buenas prácticas de desarrollo.
 
-El sistema debe permitir agregar nuevas salas, módulos o reglas sin reescribir la estructura base.
+RNF-20: El diseño del sistema debe permitir agregar nuevas funcionalidades sin modificar la estructura principal.
 
 5.6 Portabilidad
 
-El sistema debe funcionar correctamente en navegadores modernos:
+RNF-21: El sistema debe ser compatible con los navegadores modernos: Chrome, Firefox, Edge y Safari.
 
-Chrome
-
-Firefox
-
-Edge
-
-Safari
-
-Debe adaptarse correctamente a computadores, tabletas y dispositivos móviles (diseño responsivo).
+RNF-22: El sistema debe operar correctamente en Windows, Linux, macOS, Android y iOS.
 
 5.7 Base de Datos
 
-(Este punto es muy importante porque tu profe te lo criticó en el punto 3 por ponerlo en la parte equivocada)
+RNF-23: El sistema debe utilizar una base de datos SQL para almacenar toda la información.
 
-La base de datos será SQL obligatoria para todas las operaciones.
+RNF-24: La base de datos debe asegurar integridad referencial y consistencia transaccional.
 
-Toda la información se almacenará de forma consistente: usuarios, salas, reservas e inasistencias.
-
-La base de datos debe estar normalizada y permitir integridad en las transacciones.
+RNF-25: Los datos deben almacenarse normalizados para evitar redundancias innecesarias.
 
 5.8 Dependencias Operativas
 
-El sistema depende del funcionamiento del SSO o del correo institucional.
+RNF-26: El sistema depende del servicio de autenticación institucional (SSO) o correo institucional.
 
-Se requiere que la red institucional permita acceso externo al servidor del sistema.
+RNF-27: Requiere conexión estable a internet para su funcionamiento.
 
-Los administradores deberán mantener actualizada la información de salas.
+RNF-28: Los administradores deben mantener actualizada la información relacionada con salas y horarios.

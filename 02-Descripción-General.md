@@ -16,7 +16,9 @@
 </li>
 </ul>
 <p data-start="3679" data-end="3741">El siguiente diagrama ilustra el contexto general del sistema:</p>
-<p data-start="3743" data-end="3789"><em data-start="3743" data-end="3789"><img width="1002" height="658" alt="Captura de pantalla 2025-11-06 221952" src="https://github.com/user-attachments/assets/2b548e5d-f932-4b4a-9b4b-bb00f2a90927" /></em></p>
+<p data-start="3743" data-end="3789"><em data-start="3743" data-end="3789"><img width="1002" height="658" alt="
+<img width="1002" height="658" alt="Captura de pantalla 2025-11-06 221952" src="https://github.com/user-attachments/assets/a120c068-9507-488b-bd60-16c204460720" />
+
 <hr data-start="3791" data-end="3794">
 <h2 data-start="3796" data-end="3829"><strong data-start="3799" data-end="3829">2.2 Funciones del producto</strong></h2>
 <p data-start="3830" data-end="3902">El sistema proporcionará las siguientes funciones agrupadas por módulos:</p>
@@ -64,7 +66,8 @@
 <li data-start="4525" data-end="4586">
 <p data-start="4527" data-end="4586">Enviar alertas por cancelaciones, aprobaciones o cambios.</p>
 </li>
-</ul>
+</ul> 
+
 <h3 data-start="4588" data-end="4610"><strong data-start="4592" data-end="4610">2.2.5 Reportes</strong></h3>
 <ul data-start="4611" data-end="4725">
 <li data-start="4611" data-end="4645">
@@ -77,7 +80,7 @@
 <p data-start="4685" data-end="4725">Analizar indicadores de uso y sanciones.</p>
 </li>
 </ul>
-<p data-start="4727" data-end="4783"><em data-start="4727" data-end="4783">(Tu diagrama de flujo NO va aquí, sino en el Anexo B.)</em></p>
+<p data-start="4727" data-end="4783"><em data-start="4727" data-end="4783">()</em></p>
 <hr data-start="4785" data-end="4788">
 <h2 data-start="4790" data-end="4841"><strong data-start="4793" data-end="4841">2.3 Clases y características de los usuarios</strong></h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
@@ -167,3 +170,4 @@ Administrador | Gestiona salas, reportes, sanciones y configuración del sistema
 <p data-start="6719" data-end="6787">Los administradores mantienen la información de salas actualizada.</p></li></ul><!--EndFragment-->
 </body>
 </html>
+

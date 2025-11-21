@@ -23,7 +23,7 @@ El sistema reemplaza los procesos manuales existentes, proporcionando:
 - **Servicios de autenticación institucional:** validan credenciales e identidad.
 
 ### **Diagrama de contexto**
-<img width="3507" height="3342" alt="image" src="https://github.com/user-attachments/assets/1e05cdf9-dfa6-44e1-97d1-5fdfbf989003" />
+<img width="2800px" height="900px" alt="image" src="https://github.com/user-attachments/assets/1e05cdf9-dfa6-44e1-97d1-5fdfbf989003" />
 
 
 ---

@@ -20,26 +20,103 @@ El sistema contará con una interfaz web accesible desde navegadores modernos. S
 
 ---
 
-### ● Style Tile (Estilo visual)
+# 🎨 3.1.1 Style Tile (Estilo Visual)
 
-#### Paleta de colores
-- **Azul institucional (primario):** `#1E88E5`
-- **Naranja de acento (secundario):** `#FFB300`
-- **Gris claro (tarjetas):** `#F5F5F5`
-- **Gris oscuro (fondos):** `#212121`
+Este Style Tile define la identidad visual del **Sistema de Reserva de Salas Académicas**, asegurando uniformidad y coherencia en todas sus páginas y componentes.
 
-#### Tipografía
-- **Títulos:** Roboto Bold  
-- **Contenido:** Roboto Regular
+---
 
-#### Botones
-- **Primario:** fondo azul, texto blanco, borde redondeado.  
-- **Secundario:** borde azul, fondo blanco, texto azul.  
-- **Hover:** sombra ligera + tono más oscuro del color primario.
+## 🎨 Paleta de Colores
 
-#### Iconografía
-- Estilo lineal (outline).
-- Usados para: reservas, notificaciones, salas, usuarios y reportes.
+| Rol | Color | Código |
+|-----|--------|---------|
+| **Primario – Azul institucional** | Navegación, botones principales | `#1E88E5` |
+| **Secundario – Naranja de acento** | Botones de acción, alertas | `#FFB300` |
+| **Gris claro** | Tarjetas, bordes y contenedores | `#F5F5F5` |
+| **Gris oscuro (fondo)** | Fondos generales, modo oscuro | `#212121` |
+
+---
+
+## ✍️ Tipografía
+
+| Uso | Fuente | Peso |
+|------|--------|-------|
+| **Títulos y encabezados** | Roboto | Bold |
+| **Contenido general** | Roboto | Regular |
+
+> *Las fuentes deben importarse desde Google Fonts o mediante CDN.*
+
+---
+
+## 🔘 Botones
+
+### **Botón Primario**
+- Fondo: Azul institucional (`#1E88E5`)
+- Texto: Blanco
+- Esquinas: Redondeadas
+- Hover:
+  - Sombra ligera
+  - Tono azul más oscuro (`#1565C0`)
+
+### **Botón Secundario**
+- Fondo: Blanco
+- Borde: 2px Azul (`#1E88E5`)
+- Texto: Azul institucional
+- Hover:
+  - Fondo gris claro
+  - Sombra suave
+
+---
+
+## 🧩 Iconografía
+
+- Estilo: **Lineal (outline)**
+- Color principal: Azul institucional (`#1E88E5`)
+- Iconos recomendados:
+  - Salas → edificio lineal  
+  - Reservas → calendario  
+  - Notificaciones → campana  
+  - Usuarios → silueta  
+  - Reportes → documento o gráfica lineal
+
+> Se recomienda usar Material Icons, Feather Icons o Lucide Icons.
+
+---
+
+## 📐 Componentes y Estilo General
+
+### **Tarjetas (Cards)**
+- Fondo: `#F5F5F5`
+- Bordes redondeados
+- Sombra suave
+- Padding: 16–24px
+
+### **Navbar**
+- Fondo azul institucional (`#1E88E5`)
+- Texto blanco
+- Hover: Azul oscuro + subrayado sutil
+
+### **Campos de Formulario**
+- Fondo gris claro suave
+- Borde gris (`#BDBDBD`)
+- Radio 6px
+- En focus:
+  - Borde azul
+  - Sombra glow ligera
+
+---
+
+## 📑 Ejemplo de Estilo Aplicado (Descripción)
+
+- La navegación usa fondo azul con texto blanco.
+- Los botones principales destacan en azul con bordes redondeados.
+- Las páginas usan fondo gris oscuro para un estilo moderno.
+- Las tarjetas y formularios tienen un contraste suave con gris claro.
+- La iconografía outline mantiene una estética limpia y profesional.
+
+
+
+
 
 ---
 

@@ -19,7 +19,7 @@
 <p data-start="3743" data-end="3789"><em data-start="3743" data-end="3789"><img width="1002" height="658" alt="
 <img width="3507" height="3342" alt="image" src="https://github.com/user-attachments/assets/1e05cdf9-dfa6-44e1-97d1-5fdfbf989003" />
 
-" src="https://github.com/user-attachments/assets/a120c068-9507-488b-bd60-16c204460720" />
+
 
 <hr data-start="3791" data-end="3794">
 <h2 data-start="3796" data-end="3829"><strong data-start="3799" data-end="3829">2.2 Funciones del producto</strong></h2>

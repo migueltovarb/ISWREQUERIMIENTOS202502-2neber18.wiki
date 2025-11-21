@@ -5,18 +5,36 @@ Autor: Neber Camilo Melo Pantoja
 Versión del documento: 1.0
 Última actualización: 20/11/2025
 
-## Descripción del Documento
+# Descripción del Documento
 
-Este documento corresponde a la Especificación de Requerimientos de Software (SRS) del Sistema de Reservas de Salas Académicas.
-Incluye la descripción del sistema, sus interfaces, requisitos funcionales, no funcionales y diagramas de apoyo.
+Este repositorio contiene el Documento de Especificación de Requerimientos de Software (SRS) para el Sistema de Reservas de Salas Académicas, desarrollado como parte del curso de Ingeniería de Requisitos.
 
-##Índice
+El objetivo es definir de forma clara y estructurada:
 
-01 - Introducción
+La funcionalidad del sistema
 
-02 - Descripción General
+El comportamiento esperado
 
-03 - Requisitos de Interfaz Externa
+Sus restricciones
 
-04 - Características del Sistema
+Los requisitos funcionales y no funcionales
+
+La interacción con usuarios y sistemas externos
+
+# Índice
+
+01 – Introducción
+
+02 – Descripción General
+
+03 – Requisitos de Interfaz Externa
+
+04 – Características del Sistema
+
+(Próximo) 05 – Requisitos No Funcionales
+
+# Repositorio del Proyecto
+
+Puedes clonar o revisar el proyecto en:
+🔗 https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18
 

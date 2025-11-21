@@ -25,10 +25,8 @@ Este documento describe:
 
 ## **Índice**
 
-01 — **Introducción**  
-02 — **Descripción General**  
-03 — **Requisitos de Interfaz Externa**  
-04 — **Características del Sistema (Requisitos Funcionales)**  
-05 — **Requisitos No Funcionales**
-
-
+### [01 — Introducción](../../wiki/01-Introducción)
+### [02 — Descripción General](../../wiki/02-Descripción-General)
+### [03 — Requisitos de Interfaz Externa](../../wiki/03-Requisitos-de-Interfaz-Externa)
+### [04 — Características del Sistema (Requisitos Funcionales)](../../wiki/04-Requisitos-Funcionales)
+### [05 — Requisitos No Funcionales](../../wiki/05-Requisitos-No-Funcionales)

@@ -30,5 +30,5 @@ Este documento describe:
 | **01** | **Introducción** | [Ir a la sección](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/wiki/01-Introducción) |
 | **02** | **Descripción General** | [Ir a la sección](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/wiki/02-Descripción-General) |
 | **03** | **Requisitos de Interfaz Externa** | [Ir a la sección](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/wiki/03-Requisitos-de-Interfaz-Externa) |
-| **04** | **Características del Sistema** | [Ir a la sección](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/wiki/04-Requisitos-Funcionales) |
+| **04** | **Características del Sistema** | [Ir a la sección](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/wiki/04---Caracter%C3%ADsticas-del-Sistema) |
 | **05** | **Requisitos No Funcionales** | [Ir a la sección](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2neber18/wiki/05-Requisitos-No-Funcionales) |

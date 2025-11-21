@@ -23,13 +23,13 @@ La interacción con usuarios y sistemas externos
 
 # Índice
 
-01 Introducción
+01-Introducción
 
-02 Descripción General
+02-Descripción General
 
-03 Requisitos de Interfaz Externa
+03-Requisitos de Interfaz Externa
 
-04 Características del Sistema
+04-Características del Sistema
 
 
 

@@ -18,7 +18,6 @@
 <p data-start="3679" data-end="3741">El siguiente diagrama ilustra el contexto general del sistema:</p>
 <p data-start="3743" data-end="3789"><em data-start="3743" data-end="3789"><img width="1002" height="658" alt="
 <img width="3507" height="3342" alt="image" src="https://github.com/user-attachments/assets/1e05cdf9-dfa6-44e1-97d1-5fdfbf989003" />
-<img width="450" height="674" alt="image" src="https://github.com/user-attachments/assets/92a28e8f-f2f9-44bb-af8d-9528ae2e765c" />
 
 " src="https://github.com/user-attachments/assets/a120c068-9507-488b-bd60-16c204460720" />
 

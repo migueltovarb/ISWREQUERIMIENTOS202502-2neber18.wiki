@@ -31,7 +31,7 @@ Formulario donde el usuario ingresa sus credenciales.
 
 Formulario utilizado para crear nuevas cuentas.
 
-![Imagen de WhatsApp 2025-11-22 a las 15 04 16_7c93b86b](https://github.com/user-attachments/assets/d61a2169-43aa-47f4-bdb5-7ff9e8d69b70)
+![Imagen de WhatsApp 2025-11-22 a las 15 13 31_04795886](https://github.com/user-attachments/assets/d6f02425-f00d-4508-9e44-25384edcb8ac)
 
 ---
 
@@ -39,16 +39,14 @@ Formulario utilizado para crear nuevas cuentas.
 
 Vista principal del usuario autenticado, con acceso a módulos del sistema.
 
-![Imagen de WhatsApp 2025-11-22 a las 15 04 39_62f8d40d](https://github.com/user-attachments/assets/8b61198c-15a4-4570-97a8-41a1f17b5794)
+![Imagen de WhatsApp 2025-11-22 a las 15 04 16_12a974ba](https://github.com/user-attachments/assets/d6a2e03e-ad1f-44b8-82c2-d74e41344c39)
 ---
 
 ### 3.1.5 Listado de Salas
 
 Pantalla que muestra todas las salas registradas.
 
-📸 **Captura de pantalla:**
-
-![ListadoSalas](PEGA_AQUI_URL_IMAGEN_LISTADO_SALAS)
+![Imagen de WhatsApp 2025-11-22 a las 15 04 39_db4463d7](https://github.com/user-attachments/assets/c368f7cf-259a-4e91-a5bb-366227dcb79d)
 
 ---
 
@@ -56,9 +54,7 @@ Pantalla que muestra todas las salas registradas.
 
 Formulario para añadir una nueva sala académica.
 
-📸 **Captura de pantalla:**
-
-![CrearSala](PEGA_AQUI_URL_IMAGEN_CREAR_SALA)
+![Imagen de WhatsApp 2025-11-22 a las 15 05 06_325c9441](https://github.com/user-attachments/assets/973e5b49-0f14-48b4-95b2-dd60dcc898cc)
 
 ---
 
@@ -66,20 +62,14 @@ Formulario para añadir una nueva sala académica.
 
 Formulario para modificar los datos de una sala existente.
 
-📸 **Captura de pantalla:**
-
-![EditarSala](PEGA_AQUI_URL_IMAGEN_EDITAR_SALA)
+![Imagen de WhatsApp 2025-11-22 a las 15 05 28_b44f47cf](https://github.com/user-attachments/assets/3325a80d-4557-4f7f-875a-78f38174824a)
 
 ---
 
 ### 3.1.8 Style Tile (Identidad Visual)
 
 Define los colores, tipografías y estilo visual general de la plataforma.
-
-📸 **Captura del Style Tile:**
-
-![StyleTile](PEGA_AQUI_URL_IMAGEN_STYLE_TILE)
-
+<img width="1919" height="957" alt="image" src="https://github.com/user-attachments/assets/fa925a57-428e-4d48-9931-9cd67b046852" />
 ---
 
 ## 3.1.9 Características generales de la interfaz

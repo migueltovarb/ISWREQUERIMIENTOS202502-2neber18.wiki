@@ -23,9 +23,7 @@ Muestra el acceso principal al sistema, permitiendo iniciar sesión o registrars
 
 Formulario donde el usuario ingresa sus credenciales.
 
-📸 **Captura de pantalla:**
-
-![Login](PEGA_AQUI_URL_IMAGEN_LOGIN)
+![Imagen de WhatsApp 2025-11-22 a las 15 01 20_c67e054b](https://github.com/user-attachments/assets/417d5de3-f9ec-4d12-8d13-60fea437bab9)
 
 ---
 
@@ -33,9 +31,7 @@ Formulario donde el usuario ingresa sus credenciales.
 
 Formulario utilizado para crear nuevas cuentas.
 
-📸 **Captura de pantalla:**
-
-![Registro](PEGA_AQUI_URL_IMAGEN_REGISTRO)
+![Imagen de WhatsApp 2025-11-22 a las 15 04 16_7c93b86b](https://github.com/user-attachments/assets/d61a2169-43aa-47f4-bdb5-7ff9e8d69b70)
 
 ---
 
@@ -43,10 +39,7 @@ Formulario utilizado para crear nuevas cuentas.
 
 Vista principal del usuario autenticado, con acceso a módulos del sistema.
 
-📸 **Captura de pantalla:**
-
-![Dashboard](PEGA_AQUI_URL_IMAGEN_DASHBOARD)
-
+![Imagen de WhatsApp 2025-11-22 a las 15 04 39_62f8d40d](https://github.com/user-attachments/assets/8b61198c-15a4-4570-97a8-41a1f17b5794)
 ---
 
 ### 3.1.5 Listado de Salas

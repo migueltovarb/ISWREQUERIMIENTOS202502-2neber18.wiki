@@ -1,71 +1,133 @@
-# 5. Requisitos No Funcionales
+# **05 — Requisitos No Funcionales**
 
-Los requisitos no funcionales definen los atributos de calidad y restricciones técnicas que debe cumplir el Sistema de Reservas de Salas Académicas.
-
----
-
-## 5.1 Rendimiento
-
-1. **RNF-01:** El sistema debe cargar la disponibilidad de salas en un tiempo máximo de **2 segundos**.
-2. **RNF-02:** Las operaciones principales (crear, cancelar y confirmar reservas) deben ejecutarse en un máximo de **3 segundos**.
-3. **RNF-03:** El sistema debe soportar al menos **200 usuarios concurrentes** sin afectar su rendimiento.
+Los requisitos no funcionales definen los atributos de calidad, restricciones técnicas y consideraciones de operación que debe cumplir el Sistema de Reservas de Salas Académicas.
 
 ---
 
-## 5.2 Seguridad
+## **5.1 Rendimiento**
 
-1. **RNF-04:** Toda comunicación entre cliente y servidor debe realizarse mediante el protocolo **HTTPS**.
-2. **RNF-05:** El acceso al sistema debe realizarse exclusivamente mediante **correo institucional** o **SSO**.
-3. **RNF-06:** Los datos sensibles deben ser almacenados y transmitidos utilizando cifrado aprobado por la institución.
-4. **RNF-07:** El sistema debe cumplir las políticas institucionales de seguridad y protección de datos.
-5. **RNF-08:** Los intentos de acceso no autorizado deben registrarse para auditoría.
+RNF-01: El sistema debe cargar la disponibilidad de salas en un tiempo máximo de **2 segundos**.  
+RNF-02: Las operaciones principales (crear, cancelar, confirmar reservas) deben ejecutarse en **menos de 3 segundos**.  
+RNF-03: El sistema debe soportar al menos **200 usuarios concurrentes**.
 
----
-
-## 5.3 Usabilidad
-
-1. **RNF-09:** La interfaz debe ser intuitiva y organizada por roles (estudiante, docente, administrador).
-2. **RNF-10:** El sistema debe ser completamente responsivo y adaptarse a computadoras, tabletas y dispositivos móviles.
-3. **RNF-11:** La tipografía, colores y elementos visuales deben seguir el Style Tile definido para el sistema.
-4. **RNF-12:** Los mensajes de error, confirmación y advertencia deben ser claros y consistentes.
-5. **RNF-13:** La interfaz debe garantizar contraste adecuado para asegurar legibilidad.
+### **Escenario de Calidad – Latencia**
+| ID | EC-RN01 |
+|----|---------|
+| **Fuente** | Usuario académico |
+| **Estímulo** | Solicita visualizar disponibilidad de salas |
+| **Artefacto** | Sistema |
+| **Ambiente** | Operación normal |
+| **Respuesta** | Se muestra la disponibilidad consultada |
+| **Medida** | Tiempo de respuesta menor a **2 segundos** |
 
 ---
 
-## 5.4 Confiabilidad
-
-1. **RNF-14:** El sistema debe mantener una disponibilidad mínima anual del **97%**.
-2. **RNF-15:** El sistema debe recuperar el estado de las reservas en caso de fallos sin pérdida de información.
-3. **RNF-16:** El sistema debe evitar la duplicidad de reservas mediante validaciones en tiempo real.
-4. **RNF-17:** Los errores técnicos deben registrarse en archivos de log accesibles solo para administradores autorizados.
-
----
-
-## 5.5 Mantenibilidad
-
-1. **RNF-18:** El sistema debe desarrollarse de forma modular para facilitar la actualización y mantenimiento.
-2. **RNF-19:** El código fuente debe estar documentado siguiendo buenas prácticas de desarrollo.
-3. **RNF-20:** El diseño del sistema debe permitir agregar nuevas funcionalidades sin modificar la estructura principal.
+### **Escenario de Calidad – Escalabilidad**
+| ID | EC-RN02 |
+|----|---------|
+| **Fuente** | Administrador institucional |
+| **Estímulo** | Aumento de usuarios simultáneos realizando reservas |
+| **Artefacto** | Sistema |
+| **Ambiente** | Operación normal |
+| **Respuesta** | El sistema sigue procesando solicitudes sin fallos |
+| **Medida** | Soportar incremento de 50 → 200 usuarios concurrentes |
 
 ---
 
-## 5.6 Portabilidad
+## **5.2 Seguridad**
 
-1. **RNF-21:** El sistema debe ser compatible con los navegadores modernos: Chrome, Firefox, Edge y Safari.
-2. **RNF-22:** El sistema debe operar correctamente en Windows, Linux, macOS, Android y iOS.
+RNF-04: Toda comunicación entre cliente y servidor debe realizarse mediante **HTTPS**.  
+RNF-05: El acceso debe realizarse exclusivamente mediante **correo institucional o SSO**.  
+RNF-06: Los datos sensibles deben almacenar y enviarse con **cifrado institucional**.  
+RNF-07: El sistema debe cumplir con las políticas internas de **seguridad y privacidad**.  
+RNF-08: Los intentos de acceso no autorizado deben registrarse para auditoría.
+
+### **Escenario de Calidad – Seguridad**
+| ID | EC-RN03 |
+|----|---------|
+| **Fuente** | Usuario no autorizado |
+| **Estímulo** | Intenta acceder al sistema sin credenciales válidas |
+| **Artefacto** | Sistema |
+| **Ambiente** | Operación normal |
+| **Respuesta** | Acceso bloqueado y registro de intento fallido |
+| **Medida** | 100% de intentos no autorizados deben registrarse |
 
 ---
 
-## 5.7 Base de Datos
+## **5.3 Usabilidad**
 
-1. **RNF-23:** El sistema debe utilizar una base de datos **SQL** para almacenar toda la información.
-2. **RNF-24:** La base de datos debe asegurar integridad referencial y consistencia transaccional.
-3. **RNF-25:** Los datos deben almacenarse normalizados para evitar redundancias innecesarias.
+RNF-09: La interfaz debe ser intuitiva y diferenciada por rol.  
+RNF-10: El sistema debe ser totalmente **responsivo**.  
+RNF-11: La interfaz debe seguir el **Style Tile** oficial.  
+RNF-12: Los mensajes deben ser claros y consistentes.  
+RNF-13: Debe garantizarse contraste adecuado para legibilidad.
+
+### **Escenario de Calidad – Usabilidad**
+| ID | EC-RN04 |
+|----|---------|
+| **Fuente** | Nuevo usuario |
+| **Estímulo** | Ingresa y busca crear una reserva |
+| **Artefacto** | Interfaz gráfica |
+| **Ambiente** | Operación normal |
+| **Respuesta** | Encuentra y ejecuta la acción sin asistencia |
+| **Medida** | Debe completar la tarea en menos de **1 minuto** |
 
 ---
 
-## 5.8 Dependencias Operativas
+## **5.4 Confiabilidad**
 
-1. **RNF-26:** El sistema depende del servicio de autenticación institucional (SSO) o correo institucional.
-2. **RNF-27:** Requiere conexión estable a internet para su funcionamiento.
-3. **RNF-28:** Los administradores deben mantener actualizada la información relacionada con salas y horarios.
+RNF-14: Disponibilidad mínima del **97% anual**.  
+RNF-15: Recuperación del estado de reservas ante fallos.  
+RNF-16: Validaciones para evitar duplicidad de reservas.  
+RNF-17: Registro de errores técnicos disponible solo para administradores.
+
+### **Escenario de Calidad – Recuperación**
+| ID | EC-RN05 |
+|----|---------|
+| **Fuente** | Fallo inesperado del sistema |
+| **Estímulo** | Corte de energía / caída de servidor |
+| **Artefacto** | Sistema |
+| **Ambiente** | Producción |
+| **Respuesta** | El sistema restaura el estado de las reservas sin pérdida |
+| **Medida** | Recuperación completa en menos de **60 segundos** |
+
+---
+
+## **5.5 Mantenibilidad**
+
+RNF-18: Desarrollo modular.  
+RNF-19: Código documentado siguiendo buenas prácticas.  
+RNF-20: El diseño debe permitir agregar funcionalidades sin romper la arquitectura.
+
+### **Escenario de Calidad – Facilidad de Modificación**
+| ID | EC-RN06 |
+|----|---------|
+| **Fuente** | Equipo de desarrollo |
+| **Estímulo** | Solicitud de agregar un nuevo tipo de sala |
+| **Artefacto** | Sistema |
+| **Ambiente** | Desarrollo / Producción |
+| **Respuesta** | El sistema se modifica, prueba y despliega sin afectar otras funciones |
+| **Medida** | El cambio debe implementarse en **menos de 40 horas/hombre** |
+
+---
+
+## **5.6 Portabilidad**
+
+RNF-21: Compatible con Chrome, Firefox, Edge y Safari.  
+RNF-22: Debe operar correctamente en Windows, Linux, macOS, Android y iOS.
+
+---
+
+## **5.7 Base de Datos**
+
+RNF-23: Debe utilizar base de datos SQL.  
+RNF-24: Debe garantizar integridad referencial y transaccional.  
+RNF-25: Los datos deben almacenarse normalizados.
+
+---
+
+## **5.8 Dependencias Operativas**
+
+RNF-26: Dependencia del servicio SSO o correo institucional.  
+RNF-27: Requiere conexión estable a internet.  
+RNF-28: Los administradores deben mantener actualizadas salas y horarios.

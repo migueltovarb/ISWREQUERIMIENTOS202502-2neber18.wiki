@@ -1,159 +1,143 @@
-# **03 — Requisitos de Interfaz Externa**
+# 03 — Requisitos de Interfaz Externa
 
 Los requisitos de interfaz externa describen cómo el sistema interactúa con los usuarios, el hardware, otros sistemas de software y los canales de comunicación institucional.
 
 ---
 
-## **3.1 Interfaz de Usuario**
+## 3.1 Interfaz de Usuario
 
-El sistema contará con una interfaz web accesible desde navegadores modernos. Sus características principales son:
-
-### **Características generales de la interfaz**
-- Diseño responsivo adaptable a computadoras, tabletas y dispositivos móviles.
-- Formularios claros para crear, confirmar y cancelar reservas.
-- Pantalla de inicio de sesión mediante correo institucional o SSO.
-- Calendario visual para consultar disponibilidad de salas.
-- Panel exclusivo para administradores con opciones de gestión de salas, horarios, reportes e inasistencias.
-- Navegación diferenciada según rol (estudiante, docente, administrador).
-- Mensajes de confirmación, error y advertencia consistentes y visibles.
+El sistema cuenta con una interfaz web accesible desde navegadores modernos.  
+A continuación se presentan las principales pantallas que componen el sistema.
 
 ---
 
-## **3.1.1 Style Tile (Estilo Visual)**  
-Este Style Tile define la identidad visual del Sistema, asegurando uniformidad y coherencia en todas las páginas.
+### 3.1.1 Página de Inicio (Home)
 
-### **Paleta de Colores**
+Muestra el acceso principal al sistema, permitiendo iniciar sesión o registrarse.
 
-| Rol | Uso | Código |
-|-----|------|---------|
-| **Primario – Azul institucional** | Navegación, botones principales | `#1E88E5` |
-| **Secundario – Naranja de acento** | Botones de acción, alertas | `#FFB300` |
-| **Gris claro** | Tarjetas, bordes, contenedores | `#F5F5F5` |
-| **Gris oscuro (fondo)** | Fondos generales, modo oscuro | `#212121` |
+![Imagen de WhatsApp 2025-11-22 a las 15 00 17_f1eea1b2](https://github.com/user-attachments/assets/2773480c-e21e-4d06-907f-fd6f78a20121)
 
 ---
 
-### ** Tipografía**
+### 3.1.2 Pantalla de Inicio de Sesión (Login)
 
-| Uso | Fuente | Peso |
-|------|---------|--------|
-| Títulos y encabezados | Roboto | Bold |
-| Contenido general | Roboto | Regular |
+Formulario donde el usuario ingresa sus credenciales.
 
----
+📸 **Captura de pantalla:**
 
-### ** Botones**
-
-#### **Botón Primario**
-- Fondo: Azul institucional (`#1E88E5`)
-- Texto: Blanco
-- Esquinas: Redondeadas
-- **Hover:**  
-  - Sombra ligera  
-  - Azul más oscuro (`#1565C0`)
-
-#### **Botón Secundario**
-- Fondo: Blanco
-- Borde: 2px Azul (`#1E88E5`)
-- Texto: Azul institucional
-- **Hover:**  
-  - Fondo gris claro  
-  - Sombra suave  
+![Login](PEGA_AQUI_URL_IMAGEN_LOGIN)
 
 ---
 
-### ** Iconografía**
-- Estilo: Lineal (outline)
-- Color principal: Azul institucional (`#1E88E5`)
-- Iconos recomendados:
-  - Salas → edificio lineal
-  - Reservas → calendario
-  - Notificaciones → campana
-  - Usuarios → silueta
-  - Reportes → documento o gráfica lineal
+### 3.1.3 Pantalla de Registro
+
+Formulario utilizado para crear nuevas cuentas.
+
+📸 **Captura de pantalla:**
+
+![Registro](PEGA_AQUI_URL_IMAGEN_REGISTRO)
 
 ---
 
-### **📐 Componentes y Estilo General**
+### 3.1.4 Dashboard (Panel Principal)
 
-#### **Tarjetas (Cards)**
-- Fondo: `#F5F5F5`
-- Bordes redondeados
-- Sombra suave
-- Padding: 16–24px
+Vista principal del usuario autenticado, con acceso a módulos del sistema.
 
-#### **Navbar**
-- Fondo azul institucional (`#1E88E5`)
-- Texto blanco
-- Hover: Azul oscuro + subrayado sutil
+📸 **Captura de pantalla:**
 
-#### **Campos de Formulario**
-- Fondo gris claro suave
-- Borde gris (`#BDBDBD`)
-- Radio: 6px
-- **En focus:**  
-  - Borde azul  
-  - Sombra glow ligera  
+![Dashboard](PEGA_AQUI_URL_IMAGEN_DASHBOARD)
 
 ---
 
-### **📑 Ejemplo de Estilo Aplicado**
-- La navegación usa fondo azul y texto blanco.
-- Los botones principales destacan en azul con bordes redondeados.
-- Las páginas usan fondo gris oscuro para un estilo moderno.
-- Las tarjetas y formularios contrastan con gris claro.
-- La iconografía outline mantiene una estética limpia y profesional.
+### 3.1.5 Listado de Salas
+
+Pantalla que muestra todas las salas registradas.
+
+📸 **Captura de pantalla:**
+
+![ListadoSalas](PEGA_AQUI_URL_IMAGEN_LISTADO_SALAS)
 
 ---
 
-## **3.2 Interfaz de Hardware**
+### 3.1.6 Crear Sala
 
-El sistema no requiere hardware especializado. Requisitos mínimos:
+Formulario para añadir una nueva sala académica.
 
-- Dispositivo con navegador web funcional (PC, portátil, tablet o smartphone).
-- Conexión estable a internet.
-- No se requieren escáneres, sensores ni periféricos adicionales.
+📸 **Captura de pantalla:**
 
----
-
-## **3.3 Interfaz de Software**
-
-El sistema interactúa con los siguientes servicios externos:
-
-### **Servicios Integrados**
-- **Servicio de Autenticación Institucional (SSO):** valida identidad de estudiantes, docentes y administradores.
-- **Correo Institucional:** envío de notificaciones, recordatorios y alertas.
-- **APIs Institucionales (si existen):** sincronización de usuarios, horarios u otros datos académicos.
-
-### **Datos intercambiados**
-
-**Datos de usuario:**
-- Correo institucional  
-- Nombre  
-- Rol  
-
-**Datos de reserva:**
-- Sala  
-- Fecha  
-- Hora  
-- Estado  
-
-**Mensajes enviados:**
-- Alertas al correo institucional  
-- Confirmaciones y recordatorios  
-- Notificaciones de inasistencias  
+![CrearSala](PEGA_AQUI_URL_IMAGEN_CREAR_SALA)
 
 ---
 
-## **3.4 Interfaz de Comunicaciones**
+### 3.1.7 Editar Sala
 
-### **Protocolos y formatos**
-- **HTTPS:** comunicación segura entre cliente y servidor.
-- **SMTP:** envío de correos institucionales.
-- **JSON:** formato principal de intercambio de datos.
+Formulario para modificar los datos de una sala existente.
 
-### **Requisitos del canal de comunicación**
+📸 **Captura de pantalla:**
+
+![EditarSala](PEGA_AQUI_URL_IMAGEN_EDITAR_SALA)
+
+---
+
+### 3.1.8 Style Tile (Identidad Visual)
+
+Define los colores, tipografías y estilo visual general de la plataforma.
+
+📸 **Captura del Style Tile:**
+
+![StyleTile](PEGA_AQUI_URL_IMAGEN_STYLE_TILE)
+
+---
+
+## 3.1.9 Características generales de la interfaz
+
+- Diseño responsivo adaptable a computadores, tabletas y móviles.  
+- Formularios claros para crear, editar y eliminar salas.  
+- Pantalla de autenticación por correo institucional o SSO.  
+- Menú y navegación basada en roles.  
+- Mensajes de alerta consistentes.  
+- Botones y colores definidos en el Style Tile.
+
+---
+
+## 3.2 Interfaz de Hardware
+
+Requisitos mínimos:
+
+- Dispositivo con navegador web (PC, portátil, tablet, smartphone).  
+- Conexión estable a internet.  
+- No requiere hardware adicional.
+
+---
+
+## 3.3 Interfaz de Software
+
+### Servicios integrados:
+
+- **SSO Institucional:** Validación de identidad.
+- **Correo institucional:** Envío de alertas y recordatorios.
+- **APIs académicas (si están disponibles).**
+
+### Datos intercambiados:
+
+**Usuario:** correo, nombre, rol.  
+**Reserva:** sala, fecha, hora, estado.  
+**Mensajes:** confirmaciones, recordatorios, alertas de inasistencia.
+
+---
+
+## 3.4 Interfaz de Comunicaciones
+
+Protocolos y estándares utilizados:
+
+- **HTTPS:** comunicación segura.
+- **SMTP:** envío de correos.
+- **JSON:** formato de intercambio de datos.
+
+Requisitos adicionales:
+
 - Toda información sensible debe transmitirse cifrada.
-- El sistema debe cumplir las políticas institucionales de seguridad.
-- Debe garantizarse sincronización precisa entre módulos internos.
+- Cumplimiento de políticas institucionales de seguridad.
+- Sincronización interna consistente.
 
+---
